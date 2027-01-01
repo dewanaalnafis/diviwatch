@@ -1,13 +1,612 @@
 {
-  "generated_at": "2026-12-31 17:05:16",
+  "generated_at": "2027-01-01 05:56:14",
   "summary": {
     "total": 36,
-    "strong_buy": 3,
+    "strong_buy": 4,
     "buy": 20,
-    "watch": 13,
+    "watch": 12,
     "skip": 0
   },
   "strong_buy": [
+    {
+      "kode": "PTBA",
+      "nama": "PT Bukit Asam (Persero) Tbk",
+      "sektor": "Energy",
+      "harga": 2920.0,
+      "change_pct": 1.04,
+      "ma20": 2974.0,
+      "ma50": 2762.0,
+      "rsi": 51.7,
+      "macd_line": 40.26,
+      "macd_signal": 73.41,
+      "macd_bullish": false,
+      "vol_ratio": 0.45,
+      "above_ma20": false,
+      "above_ma50": true,
+      "golden_cross": true,
+      "bullish_candle": true,
+      "body_ratio": 0.33,
+      "pbv": 1.63,
+      "per": 11.49,
+      "roe": 13.08,
+      "der": 17.05,
+      "dps": 332.0,
+      "yield_kotor": 11.37,
+      "yield_bersih": 10.23,
+      "div_history": [
+        {
+          "tanggal": "2020-06-19",
+          "dps": 326.0
+        },
+        {
+          "tanggal": "2021-04-14",
+          "dps": 75.0
+        },
+        {
+          "tanggal": "2022-06-06",
+          "dps": 689.0
+        },
+        {
+          "tanggal": "2023-06-26",
+          "dps": 1094.0
+        },
+        {
+          "tanggal": "2024-05-21",
+          "dps": 398.0
+        },
+        {
+          "tanggal": "2025-06-23",
+          "dps": 332.0
+        }
+      ],
+      "div_years": 6,
+      "div_konsisten": true,
+      "ex_date": "2025-06-23",
+      "cum_date": "2025-06-22",
+      "days_to_cum": -295,
+      "price_history": [
+        {
+          "date": "2026-02-23",
+          "open": 2630.0,
+          "high": 2640.0,
+          "low": 2600.0,
+          "close": 2630.0,
+          "vol": 9446400
+        },
+        {
+          "date": "2026-02-24",
+          "open": 2630.0,
+          "high": 2630.0,
+          "low": 2590.0,
+          "close": 2590.0,
+          "vol": 15217600
+        },
+        {
+          "date": "2026-02-25",
+          "open": 2620.0,
+          "high": 2630.0,
+          "low": 2600.0,
+          "close": 2630.0,
+          "vol": 11896300
+        },
+        {
+          "date": "2026-02-26",
+          "open": 2630.0,
+          "high": 2640.0,
+          "low": 2580.0,
+          "close": 2610.0,
+          "vol": 12915200
+        },
+        {
+          "date": "2026-02-27",
+          "open": 2610.0,
+          "high": 2620.0,
+          "low": 2570.0,
+          "close": 2600.0,
+          "vol": 9458900
+        },
+        {
+          "date": "2026-03-02",
+          "open": 2620.0,
+          "high": 2750.0,
+          "low": 2610.0,
+          "close": 2750.0,
+          "vol": 73917100
+        },
+        {
+          "date": "2026-03-03",
+          "open": 2840.0,
+          "high": 2940.0,
+          "low": 2810.0,
+          "close": 2920.0,
+          "vol": 148905100
+        },
+        {
+          "date": "2026-03-04",
+          "open": 2930.0,
+          "high": 2970.0,
+          "low": 2790.0,
+          "close": 2860.0,
+          "vol": 121906900
+        },
+        {
+          "date": "2026-03-05",
+          "open": 2860.0,
+          "high": 2970.0,
+          "low": 2860.0,
+          "close": 2970.0,
+          "vol": 88323100
+        },
+        {
+          "date": "2026-03-06",
+          "open": 2970.0,
+          "high": 3010.0,
+          "low": 2910.0,
+          "close": 2980.0,
+          "vol": 94306700
+        },
+        {
+          "date": "2026-03-09",
+          "open": 2990.0,
+          "high": 2990.0,
+          "low": 2840.0,
+          "close": 2950.0,
+          "vol": 72725300
+        },
+        {
+          "date": "2026-03-10",
+          "open": 2930.0,
+          "high": 2950.0,
+          "low": 2890.0,
+          "close": 2950.0,
+          "vol": 26486000
+        },
+        {
+          "date": "2026-03-11",
+          "open": 2940.0,
+          "high": 2950.0,
+          "low": 2850.0,
+          "close": 2870.0,
+          "vol": 25995900
+        },
+        {
+          "date": "2026-03-12",
+          "open": 2870.0,
+          "high": 2930.0,
+          "low": 2870.0,
+          "close": 2910.0,
+          "vol": 25949100
+        },
+        {
+          "date": "2026-03-13",
+          "open": 2920.0,
+          "high": 2940.0,
+          "low": 2880.0,
+          "close": 2910.0,
+          "vol": 16326800
+        },
+        {
+          "date": "2026-03-16",
+          "open": 2920.0,
+          "high": 2920.0,
+          "low": 2840.0,
+          "close": 2920.0,
+          "vol": 27882300
+        },
+        {
+          "date": "2026-03-17",
+          "open": 2900.0,
+          "high": 2930.0,
+          "low": 2880.0,
+          "close": 2910.0,
+          "vol": 18156300
+        },
+        {
+          "date": "2026-03-25",
+          "open": 2910.0,
+          "high": 3170.0,
+          "low": 2890.0,
+          "close": 3160.0,
+          "vol": 134168900
+        },
+        {
+          "date": "2026-03-26",
+          "open": 3160.0,
+          "high": 3180.0,
+          "low": 3040.0,
+          "close": 3130.0,
+          "vol": 38485700
+        },
+        {
+          "date": "2026-03-27",
+          "open": 3130.0,
+          "high": 3150.0,
+          "low": 3060.0,
+          "close": 3100.0,
+          "vol": 26659000
+        },
+        {
+          "date": "2026-03-30",
+          "open": 3130.0,
+          "high": 3160.0,
+          "low": 3100.0,
+          "close": 3150.0,
+          "vol": 38180700
+        },
+        {
+          "date": "2026-03-31",
+          "open": 3160.0,
+          "high": 3220.0,
+          "low": 3130.0,
+          "close": 3180.0,
+          "vol": 48824200
+        },
+        {
+          "date": "2026-04-01",
+          "open": 3180.0,
+          "high": 3190.0,
+          "low": 2970.0,
+          "close": 2980.0,
+          "vol": 60499300
+        },
+        {
+          "date": "2026-04-02",
+          "open": 3000.0,
+          "high": 3030.0,
+          "low": 2910.0,
+          "close": 2910.0,
+          "vol": 41964800
+        },
+        {
+          "date": "2026-04-06",
+          "open": 2930.0,
+          "high": 3010.0,
+          "low": 2930.0,
+          "close": 2980.0,
+          "vol": 21950500
+        },
+        {
+          "date": "2026-04-07",
+          "open": 3000.0,
+          "high": 3010.0,
+          "low": 2870.0,
+          "close": 2930.0,
+          "vol": 33065800
+        },
+        {
+          "date": "2026-04-08",
+          "open": 2870.0,
+          "high": 2930.0,
+          "low": 2810.0,
+          "close": 2860.0,
+          "vol": 53019400
+        },
+        {
+          "date": "2026-04-09",
+          "open": 2860.0,
+          "high": 2920.0,
+          "low": 2850.0,
+          "close": 2880.0,
+          "vol": 19539100
+        },
+        {
+          "date": "2026-04-10",
+          "open": 2880.0,
+          "high": 2900.0,
+          "low": 2860.0,
+          "close": 2890.0,
+          "vol": 14675500
+        },
+        {
+          "date": "2026-04-13",
+          "open": 2900.0,
+          "high": 2950.0,
+          "low": 2890.0,
+          "close": 2920.0,
+          "vol": 17138500
+        }
+      ],
+      "ma20_history": [
+        2559.0,
+        2560.0,
+        2562.0,
+        2564.0,
+        2571.0,
+        2586.0,
+        2608.0,
+        2624.0,
+        2647.0,
+        2668.0,
+        2686.0,
+        2706.0,
+        2721.0,
+        2738.0,
+        2756.0,
+        2774.0,
+        2792.0,
+        2819.0,
+        2844.0,
+        2868.0,
+        2894.0,
+        2923.0,
+        2940.0,
+        2956.0,
+        2974.0,
+        2984.0,
+        2980.0,
+        2982.0,
+        2978.0,
+        2974.0
+      ],
+      "ma50_history": [
+        2431.0,
+        2437.0,
+        2443.0,
+        2450.0,
+        2456.0,
+        2466.0,
+        2479.0,
+        2491.0,
+        2505.0,
+        2519.0,
+        2533.0,
+        2546.0,
+        2558.0,
+        2571.0,
+        2583.0,
+        2595.0,
+        2607.0,
+        2624.0,
+        2640.0,
+        2655.0,
+        2669.0,
+        2685.0,
+        2697.0,
+        2707.0,
+        2719.0,
+        2728.0,
+        2737.0,
+        2745.0,
+        2753.0,
+        2762.0
+      ],
+      "net_income": 2929957011456,
+      "shares_outstanding": 11514357245,
+      "last_updated": "2026-04-13 14:41:31",
+      "flags": [],
+      "skor_detail": {
+        "yield_bersih_4pct": 1,
+        "yield_tidak_abnormal": 1,
+        "div_konsisten_3thn": 1,
+        "div_konsisten_5thn": 1,
+        "dividen_aktif": 1,
+        "pbv_wajar": 1,
+        "per_wajar": 1,
+        "roe_positif": 1,
+        "der_aman": 1,
+        "above_ma20": 0,
+        "above_ma50": 1,
+        "golden_cross": 1,
+        "rsi_ideal": 1,
+        "rsi_tidak_overbought": 1,
+        "macd_bullish": 0,
+        "volume_normal": 0,
+        "volume_momentum": 0,
+        "candle_bullish": 1,
+        "candle_body_kuat": 0,
+        "upcoming_dividen": 1,
+        "news_positif": 1,
+        "news_tidak_major_neg": 1
+      },
+      "total_skor": 17,
+      "skor_maks": 22,
+      "pct": 77.3,
+      "klasifikasi": "STRONG BUY",
+      "news": {
+        "overall": "positive",
+        "skor_normalized": 5.6,
+        "skor_korporasi": 4,
+        "skor_makro": -3,
+        "kategori_match": [
+          {
+            "id": 1,
+            "nama": "Dividen",
+            "sentimen": "bullish",
+            "bobot": 4,
+            "warning": "",
+            "level": "korporasi"
+          }
+        ],
+        "warnings": [],
+        "total_berita": 5,
+        "items": [
+          {
+            "title": "Saham PTBA Merosot 4,51 Persen ke Rp2.750 pada 29 Desember 2026 - Tirto.id",
+            "published": "Wed, 30 Dec 2026 04:25:11 GMT",
+            "source": "Tirto.id",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPczVtR1hDcDJUcUc0N3lsSlMxM3ZUYm8yTkpZdl9qbklyM3U4STJiSE9CSEU5SzhTc212MzZ5YmstSHVlaHhiZTZnaDZfOEhmUEdKbERmdmtiaUVoczdhYUlORjJDQnJIeEtfMWozUjZwS0ZNQm5vanZOV0xGZ0VHZHh0c0M0M3FC?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "origin": "Google News",
+            "matches": []
+          },
+          {
+            "title": "Dividen PTBA: Simulasi Dividend Yield 7,8% hingga 13% dari Laba 9M26 - Ajaib",
+            "published": "Tue, 29 Dec 2026 08:20:25 GMT",
+            "source": "Ajaib",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAzOE9fUURYank0ZDJNcEZaZ19IeGFkMHN3X2R5NHNWbk9FdUtJM0l3UEd6aWpuQ3VoVFNwaWpOcmVTeFd6aW9MTEc1Rk83Wk5jcWZJaVlmWnFucUFEdVF6SGRuRWdLdVpBdkpla2JFMGlvbGpDOWg0R3pn?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "origin": "Google News",
+            "matches": [
+              {
+                "id": 1,
+                "nama": "Dividen",
+                "sentimen": "bullish",
+                "bobot": 4,
+                "warning": "",
+                "level": "korporasi"
+              }
+            ]
+          },
+          {
+            "title": "Aturan Baru Tambang Mengintai, Saham BYAN hingga PTBA Disorot - investor.id",
+            "published": "Tue, 29 Dec 2026 05:05:00 GMT",
+            "source": "investor.id",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdGNMLUduYml6Zm5keC16WXlRWDRvTjFjcE0yak4yTktvamhhZDZhZHV5Q1hjcng5MndKWXZuT0xFeUJxeUpLdWFITldYZXZOaUd0NnM2NGs3TkhTczFZSWktSjZjY1BFX1JBMFRuMUNOVklrUnp3Q3hjUmVpeXVoWDFmNUNuN1lKQXl2TnlVdUhZMTJpTDZGMGpB?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "origin": "Google News",
+            "matches": []
+          },
+          {
+            "title": "Rekomendasi Empat Saham Batubara, Cek Target Harga AADI hingga PTBA - kontan.co.id",
+            "published": "Sun, 27 Dec 2026 22:15:35 GMT",
+            "source": "kontan.co.id",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNGRYQ1BrTkI1RS1zdDBoWDZTMkVheW4wLTdfcjE0cTF0bHZoMTVZU2tFUHBBWlJsQWQ4c1pia2dnLWZLTTgzNkZNWi1hSnJKMHh6Y2RKeFJtdnJVLVd1N0JRV1NkZjB2SHZPTU03OU8wallfZGYwQlVtY214cnQwV3A3X1RlMHpKeVBoZmlSR09hbDhZc0ZxVVBlcWZNUC1FZEFORtIBnAFBVV95cUxPWEZTT3FCYTVMWFJwcmIzNTBlYzAtdTA1QlRVTk9hMG1vWmR0bUh0cVBXeDFBc2J1NmgyRkQ0MUxuM3hKNDJXbFcwbXdRcHhuMDgxcmZIUVVLcEFmalJVNGh5RGo4QU1RN1NzS3JtRTRCWVdWR0JlVDBPRHJXU0pKdVFrUGJ2R1R6U2dsVGhEVUc1a2U4UXJ4MmxjTzc?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "origin": "Google News",
+            "matches": []
+          },
+          {
+            "title": "ITMG, SMAR, PTBA, BUMI, AALI Jadi Saham Paling Terdampak Tarif DSI - Bisnis.com - Market",
+            "published": "Sat, 26 Dec 2026 21:56:21 GMT",
+            "source": "Bisnis.com - Market",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTW01dzRxTkFoZE9Yc3VkYU4tTlJWN095RXZrUTA3QVJoSzh5Wm00LVcyTS1JeGpZV0xLSzNKRkVnS0ROTklnLXJwT2pVMHBkV2tHVl9JRE94Qk1TMGU2MEVGa3p6ZXZIYjFTdk0ySmpjQk00dl92ZlRGM0V6VFpmaWlodHI4MjU3OEk3aHptSDZiQllIOEtTRVFCdDUteTlGV2I1ai1rUGNDR2E0MlNGQ1dVak4?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "origin": "Google News",
+            "matches": []
+          }
+        ]
+      },
+      "div_history_manual": [
+        {
+          "kode": "PTBA",
+          "tahun": "2020",
+          "tipe": "TAHUNAN",
+          "dps": 74.69,
+          "harga_cum": 1097.0,
+          "div_yield": 6.81,
+          "dpr": null,
+          "ex_date": "2021-04-14",
+          "cum_date": "2021-04-13",
+          "yield_1th": 6.81
+        },
+        {
+          "kode": "PTBA",
+          "tahun": "2020",
+          "tipe": "TAHUNAN",
+          "dps": 74.69,
+          "harga_cum": 1097.0,
+          "div_yield": 6.81,
+          "dpr": 3.04,
+          "ex_date": "2021-04-14",
+          "cum_date": "2021-04-13",
+          "yield_1th": 6.81
+        },
+        {
+          "kode": "PTBA",
+          "tahun": "2021",
+          "tipe": "TAHUNAN",
+          "dps": 688.51,
+          "harga_cum": 2129.0,
+          "div_yield": 32.34,
+          "dpr": 36.05,
+          "ex_date": "2022-06-06",
+          "cum_date": "2022-06-05",
+          "yield_1th": 32.34
+        },
+        {
+          "kode": "PTBA",
+          "tahun": "2021",
+          "tipe": "TAHUNAN",
+          "dps": 688.51,
+          "harga_cum": 2129.0,
+          "div_yield": 32.34,
+          "dpr": 14.87,
+          "ex_date": "2022-06-06",
+          "cum_date": "2022-06-05",
+          "yield_1th": 32.34
+        },
+        {
+          "kode": "PTBA",
+          "tahun": "2022",
+          "tipe": "TAHUNAN",
+          "dps": 1094.05,
+          "harga_cum": 1998.0,
+          "div_yield": 54.76,
+          "dpr": 100.29,
+          "ex_date": "2023-06-26",
+          "cum_date": "2023-06-25",
+          "yield_1th": 54.76
+        },
+        {
+          "kode": "PTBA",
+          "tahun": "2022",
+          "tipe": "TAHUNAN",
+          "dps": 1094.05,
+          "harga_cum": 1998.0,
+          "div_yield": 54.76,
+          "dpr": 100.29,
+          "ex_date": "2023-06-26",
+          "cum_date": "2023-06-25",
+          "yield_1th": 54.76
+        },
+        {
+          "kode": "PTBA",
+          "tahun": "2023",
+          "tipe": "TAHUNAN",
+          "dps": 397.71,
+          "harga_cum": 2247.0,
+          "div_yield": 17.7,
+          "dpr": 75.04,
+          "ex_date": "2024-05-21",
+          "cum_date": "2024-05-20",
+          "yield_1th": 17.7
+        },
+        {
+          "kode": "PTBA",
+          "tahun": "2023",
+          "tipe": "TAHUNAN",
+          "dps": 397.71,
+          "harga_cum": 2247.0,
+          "div_yield": 17.7,
+          "dpr": 100.29,
+          "ex_date": "2024-05-21",
+          "cum_date": "2024-05-20",
+          "yield_1th": 17.7
+        },
+        {
+          "kode": "PTBA",
+          "tahun": "2024",
+          "tipe": "TAHUNAN",
+          "dps": 332.44,
+          "harga_cum": 2618.0,
+          "div_yield": 12.7,
+          "dpr": 130.72,
+          "ex_date": "2025-06-23",
+          "cum_date": "2025-06-22",
+          "yield_1th": 12.7
+        },
+        {
+          "kode": "PTBA",
+          "tahun": "2024",
+          "tipe": "TAHUNAN",
+          "dps": 332.44,
+          "harga_cum": 2618.0,
+          "div_yield": 12.7,
+          "dpr": 75.04,
+          "ex_date": "2025-06-23",
+          "cum_date": "2025-06-22",
+          "yield_1th": 12.7
+        }
+      ],
+      "ex_date_manual": "2025-06-23",
+      "cum_date_manual": "2025-06-22",
+      "dps_manual": 332.44,
+      "harga_cum": 2618.0,
+      "div_yield_cum": 12.7,
+      "dpr_manual": 75.04,
+      "yield_bersih_cum": 0.11,
+      "est_dpr": 102.02,
+      "est_dps": 259.59,
+      "est_yield_kotor": 8.89,
+      "est_yield_bersih": 8.0,
+      "est_net_income": 2929957011456,
+      "est_shares": 11514357245
+    },
     {
       "kode": "AKRA",
       "nama": "PT AKR Corporindo Tbk",
@@ -918,10 +1517,10 @@
             ]
           },
           {
-            "title": "INDF-ICBP Akhiri Buyback, Total Pembelian Capai 3 Juta Saham - IDX Channel",
-            "published": "Thu, 31 Dec 2026 11:18:00 GMT",
-            "source": "IDX Channel",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdzZGZVJhV1lBX3NJMkc2QkJTRTZfNlVtdHFrUkZIblhUNWQ5QjFOTXd4S205MVkyajVSSHE5eUF2SlRIUTFiTExXUC1ZNWo2Wkd5Y2NDSnlnbHl3MUY3NkNlaWhST1JTdm5NVlc5UVNJamZjMzUtc3dKWE1VUkpzUkpHYTl5d0xIcTJRa0V4Z1I1dllEdHpuOVVkcURfdjDSAaQBQVVfeXFMT0p5c1ZheVhZaE1tREd5bWZEUTNabjlIVGlPY1R5TkdXaGhiQzNmVTdBOG1mRDlkVXA1dXFMUkd5aThKTlg5bm5ySkg5ZEhwcU5SVWxDV1k0d05weFRQdHNueVN0TlozVUloeDdQUGhmXzZRSFgtZ1h2eXRzOVJaOFFDT3B4MGZWNHJYbll0LVF1N1pLZGlTd3pLV0ExVV85VGVuZ08?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "title": "Emiten Grup Salim serap 3,02 juta saham lewat buyback - IDNFinancials",
+            "published": "Fri, 01 Jan 2027 03:00:00 GMT",
+            "source": "IDNFinancials",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOX1BWejVJZUJLTkhtVjNGQ0FVdUxncVpLcmR4Y3FHbk1LeXpyMjJNMEpVeDl3QnFXbTQ3dFFWckpkVWRaMXpDUUU2NHhicHQwTTNkMDJCWmRxRk9hZU5aMWZ2X3QxZmFScmQzMk5xSDVINWczaDF0TWM5MnpScmN3djJHcEZmZU5IWWFtNjJ0X2dWVGtrcTJnTThRSmFrZw?oc=5&hl=en-US&gl=US&ceid=US:en",
             "origin": "Google News",
             "matches": [
               {
@@ -943,18 +1542,10 @@
             "matches": []
           },
           {
-            "title": "Tutup 2026, Orang Terkaya Indonesia Ini Beli Saham Rp 16,64 T, Harga Saham Loncat 11% - kontan.co.id",
-            "published": "Wed, 30 Dec 2026 23:25:03 GMT",
-            "source": "kontan.co.id",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOTRxZ1drRXZGaHZXSl92ck5vZ0l2bVNoTU1wamZyT1ZvT252UDNvSTVwQjJpQ3RBUThneTVocF9zc1VjT0RZWkYteEtFNTB1UlhnZndULTFMQWJUX1pMT2sxeGFvUUlheG01UW5JV0RWMjVqak5qWkkwdW9zYUE0ZllKUlZwSVFndzdUeFc2Qzh3TmNCRERXNlZUMDBON0lyU1Q2R05MNXJITmtoRVk4MHpTMUk2RDlP0gGwAUFVX3lxTE5mZXptNllibVhULXpEb2o2UDRuVGo2NXNBZWJjeGp4TjFOMUhWVExrdXg2Wm5kRVg2THVlODU2VXdHb0hQZ3N0eW5UUmVsX0VDcVptU0J2b0Z1eUNfeEhDaXNHalYtbVdVNmpPbGhlTEVSUzE5RVpQbkRJQnlGZkp0QS03cTdPZkFEc3EtYTBZMGhBTVNJa1VaZWRieGhjUkl5aFJ6RXBnaXpqOWYzcllj?oc=5&hl=en-US&gl=US&ceid=US:en",
-            "origin": "Google News",
-            "matches": []
-          },
-          {
-            "title": "Indofood Rampungkan Buyback 3,02 Juta Saham - cwibc.co.id",
-            "published": "Thu, 31 Dec 2026 11:23:49 GMT",
-            "source": "cwibc.co.id",
-            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sYVZaUDk0WGtia1c5dDlmQTM3YUMyVmE3X24yMEIwdlRqX2xFWVM0STdfNDh5dDhKVWd6czZYTTZuVmZ6SUVOTk1nTWR4WWlMME43VW1UUXJsS29iNV9pbjZ1dw?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "title": "INDF-ICBP Akhiri Buyback, Total Pembelian Capai 3 Juta Saham - IDX Channel",
+            "published": "Thu, 31 Dec 2026 11:18:00 GMT",
+            "source": "IDX Channel",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSnlzVmF5WFloTW1ER3ltZkRRM1puOUhUaU9jVHlOR1doaGJDM2ZVN0E4bWZEOWRVcDV1cUxSR3lpOEpOWDlubnJKSDlkSHBxTlJVbENXWTR3TnB4VFB0c255U3ROWjNVSWh4N1BQaGZfNlFIWC1nWHZ5dHM5Ulo4UUNPcHgwZlY0clhuWXQtUXU3WktkaVN3ektXQTFVXzlUZW5nT9IBpAFBVV95cUxPSnlzVmF5WFloTW1ER3ltZkRRM1puOUhUaU9jVHlOR1doaGJDM2ZVN0E4bWZEOWRVcDV1cUxSR3lpOEpOWDlubnJKSDlkSHBxTlJVbENXWTR3TnB4VFB0c255U3ROWjNVSWh4N1BQaGZfNlFIWC1nWHZ5dHM5Ulo4UUNPcHgwZlY0clhuWXQtUXU3WktkaVN3ektXQTFVXzlUZW5nTw?oc=5&hl=en-US&gl=US&ceid=US:en",
             "origin": "Google News",
             "matches": [
               {
@@ -966,6 +1557,14 @@
                 "level": "korporasi"
               }
             ]
+          },
+          {
+            "title": "Tutup 2026, Orang Terkaya Indonesia Ini Beli Saham Rp 16,64 T, Harga Saham Loncat 11% - kontan.co.id",
+            "published": "Wed, 30 Dec 2026 23:25:03 GMT",
+            "source": "kontan.co.id",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOTRxZ1drRXZGaHZXSl92ck5vZ0l2bVNoTU1wamZyT1ZvT252UDNvSTVwQjJpQ3RBUThneTVocF9zc1VjT0RZWkYteEtFNTB1UlhnZndULTFMQWJUX1pMT2sxeGFvUUlheG01UW5JV0RWMjVqak5qWkkwdW9zYUE0ZllKUlZwSVFndzdUeFc2Qzh3TmNCRERXNlZUMDBON0lyU1Q2R05MNXJITmtoRVk4MHpTMUk2RDlP0gGwAUFVX3lxTE5mZXptNllibVhULXpEb2o2UDRuVGo2NXNBZWJjeGp4TjFOMUhWVExrdXg2Wm5kRVg2THVlODU2VXdHb0hQZ3N0eW5UUmVsX0VDcVptU0J2b0Z1eUNfeEhDaXNHalYtbVdVNmpPbGhlTEVSUzE5RVpQbkRJQnlGZkp0QS03cTdPZkFEc3EtYTBZMGhBTVNJa1VaZWRieGhjUkl5aFJ6RXBnaXpqOWYzcllj?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "origin": "Google News",
+            "matches": []
           }
         ]
       },
@@ -1509,18 +2108,18 @@
         "total_berita": 5,
         "items": [
           {
-            "title": "Harga Saham BUMN Telekomunikasi Naik 4,8% Jelang 2026, Apakah 2027 Layak Dibeli? - kontan.co.id",
-            "published": "Tue, 29 Dec 2026 22:47:29 GMT",
-            "source": "kontan.co.id",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdlFQWmxvaFNYZXM1X1k5UG5DaDBCcUtzal9YQXlYZ3p4b19icDB5SHRGci05ajdmaVp3MHFqaGt2empWaWJhY1hUUXRUSEZpcUNIaHAxd0NvbTZHa3VVN2FxeGVXNEFxSEJ5VG5Dek92ajctRF9Ic3Vud09Sd2pwa2NRMFBjcVZZbTZOeHRnZmVRS09DUFVVNUVUZmR4b0ZiUmU0M29kbmNGRnVmMmlsckhn0gGqAUFVX3lxTE1ObjB0bHcyc0w3WXBfdy1vWFVfTGpLNjhuMk84bTVzZ09PRzNpdnFCX2ZpWUQtRVFwRm8yZlUtQXNoRVphb0lSeEdzRlpPdW9HUE1xazlrSXJ5SERSenZ6SGVKRmxFcUZsc2YzRFVnb1p6dWVZU2FyQTUtZ000UDlRbWZ2am00MGFoTWpJQjJ6NDhjUHhQaTAwZTRwZGFsQi11SzcwMzNKSGhB?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "title": "IHSG Dibuka Menguat ke 5.175, Saham TLKM, BBRI hingga EMTK Tancap Gas - Bisnis.com - Market",
+            "published": "Tue, 29 Dec 2026 02:13:24 GMT",
+            "source": "Bisnis.com - Market",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb2ZEaG01VU1PZVJOM1dJZ3pyRUNYVWh0b29XUHJIbktOc0dBR1prSW9IZnlFRUpRd3lYNlRyNnJrV3Uta3ZadEZPajBYQkJDUV9udzA5THBIUWN6UVdxSUJYdTNNSTI4STRBYU8tUlR1WVl2VnR3Wnl1WDRMcFRSdi1TNmFFbTFFelhMeVFCVUpkd284RnljOERnOGNkM0Z4WTMzWV9OVWVwVVBya0ptVjhrdVNTVHc?oc=5&hl=en-US&gl=US&ceid=US:en",
             "origin": "Google News",
             "matches": []
           },
           {
-            "title": "IHSG Dibuka Menguat ke 5.203, Saham TLKM, BMRI hingga ESSA Melaju - Bisnis.com - Market",
-            "published": "Mon, 28 Dec 2026 02:15:14 GMT",
-            "source": "Bisnis.com - Market",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcG5IRXdyOW1YbzZybWEtbFk3OFdhS2dhdDNsMWFnQmFYYWl1WVp3eWJmNWxEWnEwZUItLV95a1FHRTc5ZEFzaFFOcTJGR2lwNl9ldGRkQmhGS1ZiSFoxLXpaekxhX3l0ajBwWjNINVRwQlB4ajREY2hRZ1pFczMwUWxiWFdWT1ZqbFRoTDhhRTc5R3ljLWFMaElHWlFoNWZUblp6Y3Z0OGZVSG0zYUw4WDF3?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "title": "Harga Saham BUMN Telekomunikasi Naik 4,8% Jelang 2026, Apakah 2027 Layak Dibeli? - kontan.co.id",
+            "published": "Tue, 29 Dec 2026 22:47:29 GMT",
+            "source": "kontan.co.id",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdlFQWmxvaFNYZXM1X1k5UG5DaDBCcUtzal9YQXlYZ3p4b19icDB5SHRGci05ajdmaVp3MHFqaGt2empWaWJhY1hUUXRUSEZpcUNIaHAxd0NvbTZHa3VVN2FxeGVXNEFxSEJ5VG5Dek92ajctRF9Ic3Vud09Sd2pwa2NRMFBjcVZZbTZOeHRnZmVRS09DUFVVNUVUZmR4b0ZiUmU0M29kbmNGRnVmMmlsckhn0gGqAUFVX3lxTE1ObjB0bHcyc0w3WXBfdy1vWFVfTGpLNjhuMk84bTVzZ09PRzNpdnFCX2ZpWUQtRVFwRm8yZlUtQXNoRVphb0lSeEdzRlpPdW9HUE1xazlrSXJ5SERSenZ6SGVKRmxFcUZsc2YzRFVnb1p6dWVZU2FyQTUtZ000UDlRbWZ2am00MGFoTWpJQjJ6NDhjUHhQaTAwZTRwZGFsQi11SzcwMzNKSGhB?oc=5&hl=en-US&gl=US&ceid=US:en",
             "origin": "Google News",
             "matches": []
           },
@@ -1533,18 +2132,18 @@
             "matches": []
           },
           {
-            "title": "Saham BBCA Diborong Asing Rp1,50 Triliun Sepanjang 1–23 Desember 2026 - Ajaib",
-            "published": "Mon, 28 Dec 2026 02:50:35 GMT",
-            "source": "Ajaib",
-            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QcU1VdWI5NnZBWkNQN2RzWUpfVzRQYUtvNXdzZHhJVzFpRFE2aTFsblRPUFJlOWluMW5yTEswZGljR01OcTNKcDlqd1pVb1NJZVM0cGVsZ3p2SUJpR1REWGtCQ05TOS1zNHlIUVd1X0tfbU9UUTNMWW1sbkM?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "title": "BBRI dan TLKM Teratas, Cek 10 Saham Net Sell Terbesar Asing di Awal Pekan Ini - TradingView",
+            "published": "Mon, 28 Dec 2026 11:42:27 GMT",
+            "source": "TradingView",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yVmtPd0l4eEQtMjQ2YURwNXg2RG1qUERCNUtITVZLQ1UyaW92bFRoM29SSHdZd1c3LXl2NS1WX2Nfc1N2SUgzR09Qd2hLV3A1YTRBb0ZVMmZuNTdLZGR2QzlWb0xoZw?oc=5&hl=en-US&gl=US&ceid=US:en",
             "origin": "Google News",
             "matches": []
           },
           {
-            "title": "Prajogo Pangestu Beli 12,98 Miliar Saham TPIA Senilai Rp16,64 Triliun - SWA.co.id",
-            "published": "Wed, 30 Dec 2026 12:50:00 GMT",
-            "source": "SWA.co.id",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYTNpTkkwZWJyWllIYnpFelNnb0lOb01jNndQVzZ1cllqTWstVjFYMWxvaVhMSFZOWFlvUEJYSWVGYVRiQm12RTR5ZmEzVVNYV2lGNDlNaVgwNUxjWThxM2xyNHpNd3dPeVl2Yi1PM0JoLWw4VE1UMS05ZkVlYkU1b05QMXFlX3FvQ0kwZjk5eDByUkN5VHdyV1FhMkdlUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "title": "Saham BBCA Diborong Asing Rp1,50 Triliun Sepanjang 1–23 Desember 2026 - Ajaib",
+            "published": "Mon, 28 Dec 2026 02:50:35 GMT",
+            "source": "Ajaib",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QcU1VdWI5NnZBWkNQN2RzWUpfVzRQYUtvNXdzZHhJVzFpRFE2aTFsblRPUFJlOWluMW5yTEswZGljR01OcTNKcDlqd1pVb1NJZVM0cGVsZ3p2SUJpR1REWGtCQ05TOS1zNHlIUVd1X0tfbU9UUTNMWW1sbkM?oc=5&hl=en-US&gl=US&ceid=US:en",
             "origin": "Google News",
             "matches": []
           }
@@ -1954,599 +2553,9 @@
         "skor_makro": -3,
         "kategori_match": [],
         "warnings": [],
-        "total_berita": 1,
-        "items": [
-          {
-            "title": "Bank Daerah Ramai-Ramai Bidik IPO, Tapi Jalan Menuju Bursa Ternyata Tak Mudah - kontan.co.id",
-            "published": "Mon, 28 Dec 2026 10:11:38 GMT",
-            "source": "kontan.co.id",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbm9nRUtmS3hLeEVuQVNYRFpGcFRvVlk1bEpMNERsVHZOSi1xYWcyVTFZZlVpRWJJNE1sQmZybE1rSHdhZlV4bHhMcUJCUnB5aGI3ak1BaHVrNmpiZHNIRVR4OGJCN2pQZDJMY2RkaUpGeGFDT2prZ2xHUkZ6Qm1JM0RPZTdvLUVjRWcwODJFMl9HamdGdE1SWUxCYUVURllsSndaSEF5UDNLN2tNQmxxRtIBqgFBVV95cUxNZW4yUXJlNGxidUZMY0ZLWlM4VUdGeEhRMG4tajhDV214S3dIbGs1NTd1c0t0MEFlSFhmNTZNWWVYMEFCYVFKVkQ2RldxV1dCYV9hY255c0FGMVlpc0oycWhGRVZrQ2IzNkJDMmZ1T3NHV0gtUk94V3N3ODA3emNILUh4VlF2am9JbHJLVVNCbVU0Q29vYzBtZWc3dHlWRUQ2OENPRkgyRGk2dw?oc=5&hl=en-US&gl=US&ceid=US:en",
-            "origin": "Google News",
-            "matches": []
-          }
-        ]
+        "total_berita": 0,
+        "items": []
       }
-    },
-    {
-      "kode": "PTBA",
-      "nama": "PT Bukit Asam (Persero) Tbk",
-      "sektor": "Energy",
-      "harga": 2920.0,
-      "change_pct": 1.04,
-      "ma20": 2974.0,
-      "ma50": 2762.0,
-      "rsi": 51.7,
-      "macd_line": 40.26,
-      "macd_signal": 73.41,
-      "macd_bullish": false,
-      "vol_ratio": 0.45,
-      "above_ma20": false,
-      "above_ma50": true,
-      "golden_cross": true,
-      "bullish_candle": true,
-      "body_ratio": 0.33,
-      "pbv": 1.63,
-      "per": 11.49,
-      "roe": 13.08,
-      "der": 17.05,
-      "dps": 332.0,
-      "yield_kotor": 11.37,
-      "yield_bersih": 10.23,
-      "div_history": [
-        {
-          "tanggal": "2020-06-19",
-          "dps": 326.0
-        },
-        {
-          "tanggal": "2021-04-14",
-          "dps": 75.0
-        },
-        {
-          "tanggal": "2022-06-06",
-          "dps": 689.0
-        },
-        {
-          "tanggal": "2023-06-26",
-          "dps": 1094.0
-        },
-        {
-          "tanggal": "2024-05-21",
-          "dps": 398.0
-        },
-        {
-          "tanggal": "2025-06-23",
-          "dps": 332.0
-        }
-      ],
-      "div_years": 6,
-      "div_konsisten": true,
-      "ex_date": "2025-06-23",
-      "cum_date": "2025-06-22",
-      "days_to_cum": -295,
-      "price_history": [
-        {
-          "date": "2026-02-23",
-          "open": 2630.0,
-          "high": 2640.0,
-          "low": 2600.0,
-          "close": 2630.0,
-          "vol": 9446400
-        },
-        {
-          "date": "2026-02-24",
-          "open": 2630.0,
-          "high": 2630.0,
-          "low": 2590.0,
-          "close": 2590.0,
-          "vol": 15217600
-        },
-        {
-          "date": "2026-02-25",
-          "open": 2620.0,
-          "high": 2630.0,
-          "low": 2600.0,
-          "close": 2630.0,
-          "vol": 11896300
-        },
-        {
-          "date": "2026-02-26",
-          "open": 2630.0,
-          "high": 2640.0,
-          "low": 2580.0,
-          "close": 2610.0,
-          "vol": 12915200
-        },
-        {
-          "date": "2026-02-27",
-          "open": 2610.0,
-          "high": 2620.0,
-          "low": 2570.0,
-          "close": 2600.0,
-          "vol": 9458900
-        },
-        {
-          "date": "2026-03-02",
-          "open": 2620.0,
-          "high": 2750.0,
-          "low": 2610.0,
-          "close": 2750.0,
-          "vol": 73917100
-        },
-        {
-          "date": "2026-03-03",
-          "open": 2840.0,
-          "high": 2940.0,
-          "low": 2810.0,
-          "close": 2920.0,
-          "vol": 148905100
-        },
-        {
-          "date": "2026-03-04",
-          "open": 2930.0,
-          "high": 2970.0,
-          "low": 2790.0,
-          "close": 2860.0,
-          "vol": 121906900
-        },
-        {
-          "date": "2026-03-05",
-          "open": 2860.0,
-          "high": 2970.0,
-          "low": 2860.0,
-          "close": 2970.0,
-          "vol": 88323100
-        },
-        {
-          "date": "2026-03-06",
-          "open": 2970.0,
-          "high": 3010.0,
-          "low": 2910.0,
-          "close": 2980.0,
-          "vol": 94306700
-        },
-        {
-          "date": "2026-03-09",
-          "open": 2990.0,
-          "high": 2990.0,
-          "low": 2840.0,
-          "close": 2950.0,
-          "vol": 72725300
-        },
-        {
-          "date": "2026-03-10",
-          "open": 2930.0,
-          "high": 2950.0,
-          "low": 2890.0,
-          "close": 2950.0,
-          "vol": 26486000
-        },
-        {
-          "date": "2026-03-11",
-          "open": 2940.0,
-          "high": 2950.0,
-          "low": 2850.0,
-          "close": 2870.0,
-          "vol": 25995900
-        },
-        {
-          "date": "2026-03-12",
-          "open": 2870.0,
-          "high": 2930.0,
-          "low": 2870.0,
-          "close": 2910.0,
-          "vol": 25949100
-        },
-        {
-          "date": "2026-03-13",
-          "open": 2920.0,
-          "high": 2940.0,
-          "low": 2880.0,
-          "close": 2910.0,
-          "vol": 16326800
-        },
-        {
-          "date": "2026-03-16",
-          "open": 2920.0,
-          "high": 2920.0,
-          "low": 2840.0,
-          "close": 2920.0,
-          "vol": 27882300
-        },
-        {
-          "date": "2026-03-17",
-          "open": 2900.0,
-          "high": 2930.0,
-          "low": 2880.0,
-          "close": 2910.0,
-          "vol": 18156300
-        },
-        {
-          "date": "2026-03-25",
-          "open": 2910.0,
-          "high": 3170.0,
-          "low": 2890.0,
-          "close": 3160.0,
-          "vol": 134168900
-        },
-        {
-          "date": "2026-03-26",
-          "open": 3160.0,
-          "high": 3180.0,
-          "low": 3040.0,
-          "close": 3130.0,
-          "vol": 38485700
-        },
-        {
-          "date": "2026-03-27",
-          "open": 3130.0,
-          "high": 3150.0,
-          "low": 3060.0,
-          "close": 3100.0,
-          "vol": 26659000
-        },
-        {
-          "date": "2026-03-30",
-          "open": 3130.0,
-          "high": 3160.0,
-          "low": 3100.0,
-          "close": 3150.0,
-          "vol": 38180700
-        },
-        {
-          "date": "2026-03-31",
-          "open": 3160.0,
-          "high": 3220.0,
-          "low": 3130.0,
-          "close": 3180.0,
-          "vol": 48824200
-        },
-        {
-          "date": "2026-04-01",
-          "open": 3180.0,
-          "high": 3190.0,
-          "low": 2970.0,
-          "close": 2980.0,
-          "vol": 60499300
-        },
-        {
-          "date": "2026-04-02",
-          "open": 3000.0,
-          "high": 3030.0,
-          "low": 2910.0,
-          "close": 2910.0,
-          "vol": 41964800
-        },
-        {
-          "date": "2026-04-06",
-          "open": 2930.0,
-          "high": 3010.0,
-          "low": 2930.0,
-          "close": 2980.0,
-          "vol": 21950500
-        },
-        {
-          "date": "2026-04-07",
-          "open": 3000.0,
-          "high": 3010.0,
-          "low": 2870.0,
-          "close": 2930.0,
-          "vol": 33065800
-        },
-        {
-          "date": "2026-04-08",
-          "open": 2870.0,
-          "high": 2930.0,
-          "low": 2810.0,
-          "close": 2860.0,
-          "vol": 53019400
-        },
-        {
-          "date": "2026-04-09",
-          "open": 2860.0,
-          "high": 2920.0,
-          "low": 2850.0,
-          "close": 2880.0,
-          "vol": 19539100
-        },
-        {
-          "date": "2026-04-10",
-          "open": 2880.0,
-          "high": 2900.0,
-          "low": 2860.0,
-          "close": 2890.0,
-          "vol": 14675500
-        },
-        {
-          "date": "2026-04-13",
-          "open": 2900.0,
-          "high": 2950.0,
-          "low": 2890.0,
-          "close": 2920.0,
-          "vol": 17138500
-        }
-      ],
-      "ma20_history": [
-        2559.0,
-        2560.0,
-        2562.0,
-        2564.0,
-        2571.0,
-        2586.0,
-        2608.0,
-        2624.0,
-        2647.0,
-        2668.0,
-        2686.0,
-        2706.0,
-        2721.0,
-        2738.0,
-        2756.0,
-        2774.0,
-        2792.0,
-        2819.0,
-        2844.0,
-        2868.0,
-        2894.0,
-        2923.0,
-        2940.0,
-        2956.0,
-        2974.0,
-        2984.0,
-        2980.0,
-        2982.0,
-        2978.0,
-        2974.0
-      ],
-      "ma50_history": [
-        2431.0,
-        2437.0,
-        2443.0,
-        2450.0,
-        2456.0,
-        2466.0,
-        2479.0,
-        2491.0,
-        2505.0,
-        2519.0,
-        2533.0,
-        2546.0,
-        2558.0,
-        2571.0,
-        2583.0,
-        2595.0,
-        2607.0,
-        2624.0,
-        2640.0,
-        2655.0,
-        2669.0,
-        2685.0,
-        2697.0,
-        2707.0,
-        2719.0,
-        2728.0,
-        2737.0,
-        2745.0,
-        2753.0,
-        2762.0
-      ],
-      "net_income": 2929957011456,
-      "shares_outstanding": 11514357245,
-      "last_updated": "2026-04-13 14:41:31",
-      "flags": [],
-      "skor_detail": {
-        "yield_bersih_4pct": 1,
-        "yield_tidak_abnormal": 1,
-        "div_konsisten_3thn": 1,
-        "div_konsisten_5thn": 1,
-        "dividen_aktif": 1,
-        "pbv_wajar": 1,
-        "per_wajar": 1,
-        "roe_positif": 1,
-        "der_aman": 1,
-        "above_ma20": 0,
-        "above_ma50": 1,
-        "golden_cross": 1,
-        "rsi_ideal": 1,
-        "rsi_tidak_overbought": 1,
-        "macd_bullish": 0,
-        "volume_normal": 0,
-        "volume_momentum": 0,
-        "candle_bullish": 1,
-        "candle_body_kuat": 0,
-        "upcoming_dividen": 1,
-        "news_positif": 0,
-        "news_tidak_major_neg": 1
-      },
-      "total_skor": 16,
-      "skor_maks": 22,
-      "pct": 72.7,
-      "klasifikasi": "BUY",
-      "news": {
-        "overall": "negative",
-        "skor_normalized": 3.1,
-        "skor_korporasi": 0,
-        "skor_makro": -3,
-        "kategori_match": [],
-        "warnings": [],
-        "total_berita": 5,
-        "items": [
-          {
-            "title": "Saham PTBA Merosot 4,51 Persen ke Rp2.750 pada 29 Desember 2026 - Tirto.id",
-            "published": "Wed, 30 Dec 2026 04:25:11 GMT",
-            "source": "Tirto.id",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPczVtR1hDcDJUcUc0N3lsSlMxM3ZUYm8yTkpZdl9qbklyM3U4STJiSE9CSEU5SzhTc212MzZ5YmstSHVlaHhiZTZnaDZfOEhmUEdKbERmdmtiaUVoczdhYUlORjJDQnJIeEtfMWozUjZwS0ZNQm5vanZOV0xGZ0VHZHh0c0M0M3FC?oc=5&hl=en-US&gl=US&ceid=US:en",
-            "origin": "Google News",
-            "matches": []
-          },
-          {
-            "title": "Aturan Baru Tambang Mengintai, Saham BYAN hingga PTBA Disorot - investor.id",
-            "published": "Tue, 29 Dec 2026 05:05:00 GMT",
-            "source": "investor.id",
-            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdGNMLUduYml6Zm5keC16WXlRWDRvTjFjcE0yak4yTktvamhhZDZhZHV5Q1hjcng5MndKWXZuT0xFeUJxeUpLdWFITldYZXZOaUd0NnM2NGs3TkhTczFZSWktSjZjY1BFX1JBMFRuMUNOVklrUnp3Q3hjUmVpeXVoWDFmNUNuN1lKQXl2TnlVdUhZMTJpTDZGMGpB?oc=5&hl=en-US&gl=US&ceid=US:en",
-            "origin": "Google News",
-            "matches": []
-          },
-          {
-            "title": "Rekomendasi Empat Saham Batubara, Cek Target Harga AADI hingga PTBA - kontan.co.id",
-            "published": "Sun, 27 Dec 2026 22:15:35 GMT",
-            "source": "kontan.co.id",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNGRYQ1BrTkI1RS1zdDBoWDZTMkVheW4wLTdfcjE0cTF0bHZoMTVZU2tFUHBBWlJsQWQ4c1pia2dnLWZLTTgzNkZNWi1hSnJKMHh6Y2RKeFJtdnJVLVd1N0JRV1NkZjB2SHZPTU03OU8wallfZGYwQlVtY214cnQwV3A3X1RlMHpKeVBoZmlSR09hbDhZc0ZxVVBlcWZNUC1FZEFORtIBnAFBVV95cUxPWEZTT3FCYTVMWFJwcmIzNTBlYzAtdTA1QlRVTk9hMG1vWmR0bUh0cVBXeDFBc2J1NmgyRkQ0MUxuM3hKNDJXbFcwbXdRcHhuMDgxcmZIUVVLcEFmalJVNGh5RGo4QU1RN1NzS3JtRTRCWVdWR0JlVDBPRHJXU0pKdVFrUGJ2R1R6U2dsVGhEVUc1a2U4UXJ4MmxjTzc?oc=5&hl=en-US&gl=US&ceid=US:en",
-            "origin": "Google News",
-            "matches": []
-          },
-          {
-            "title": "ITMG, SMAR, PTBA, BUMI, AALI Jadi Saham Paling Terdampak Tarif DSI - Bisnis.com - Market",
-            "published": "Sat, 26 Dec 2026 21:56:21 GMT",
-            "source": "Bisnis.com - Market",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTW01dzRxTkFoZE9Yc3VkYU4tTlJWN095RXZrUTA3QVJoSzh5Wm00LVcyTS1JeGpZV0xLSzNKRkVnS0ROTklnLXJwT2pVMHBkV2tHVl9JRE94Qk1TMGU2MEVGa3p6ZXZIYjFTdk0ySmpjQk00dl92ZlRGM0V6VFpmaWlodHI4MjU3OEk3aHptSDZiQllIOEtTRVFCdDUteTlGV2I1ai1rUGNDR2E0MlNGQ1dVak4?oc=5&hl=en-US&gl=US&ceid=US:en",
-            "origin": "Google News",
-            "matches": []
-          },
-          {
-            "title": "Tarif DSI 0,5% Berlaku Januari, Laba ITMG dan SMAR Berpotensi Paling Tergerus - Ajaib",
-            "published": "Thu, 31 Dec 2026 01:26:07 GMT",
-            "source": "Ajaib",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcUJPYVlWVDRRRkNFZ2EycUgwWTFiTGhmWEdTYk42ZkRvZEh2NmpJQ3NGbnB6VllQclh1Mzh6WEdkbjJCWXhuMEZmNTJ1REkxSDZhRmVNWThiUkNjdVdvSVRPWVJGV2NUdk1tNWtfNi1DdnJmZERqaUZaVThfMDB4dkpnRUkzVzkwUy0waFJqcjlfUDZOd2pwUDJiV0ZjTkRJ?oc=5&hl=en-US&gl=US&ceid=US:en",
-            "origin": "Google News",
-            "matches": []
-          }
-        ]
-      },
-      "div_history_manual": [
-        {
-          "kode": "PTBA",
-          "tahun": "2020",
-          "tipe": "TAHUNAN",
-          "dps": 74.69,
-          "harga_cum": 1097.0,
-          "div_yield": 6.81,
-          "dpr": null,
-          "ex_date": "2021-04-14",
-          "cum_date": "2021-04-13",
-          "yield_1th": 6.81
-        },
-        {
-          "kode": "PTBA",
-          "tahun": "2020",
-          "tipe": "TAHUNAN",
-          "dps": 74.69,
-          "harga_cum": 1097.0,
-          "div_yield": 6.81,
-          "dpr": 3.04,
-          "ex_date": "2021-04-14",
-          "cum_date": "2021-04-13",
-          "yield_1th": 6.81
-        },
-        {
-          "kode": "PTBA",
-          "tahun": "2021",
-          "tipe": "TAHUNAN",
-          "dps": 688.51,
-          "harga_cum": 2129.0,
-          "div_yield": 32.34,
-          "dpr": 36.05,
-          "ex_date": "2022-06-06",
-          "cum_date": "2022-06-05",
-          "yield_1th": 32.34
-        },
-        {
-          "kode": "PTBA",
-          "tahun": "2021",
-          "tipe": "TAHUNAN",
-          "dps": 688.51,
-          "harga_cum": 2129.0,
-          "div_yield": 32.34,
-          "dpr": 14.87,
-          "ex_date": "2022-06-06",
-          "cum_date": "2022-06-05",
-          "yield_1th": 32.34
-        },
-        {
-          "kode": "PTBA",
-          "tahun": "2022",
-          "tipe": "TAHUNAN",
-          "dps": 1094.05,
-          "harga_cum": 1998.0,
-          "div_yield": 54.76,
-          "dpr": 100.29,
-          "ex_date": "2023-06-26",
-          "cum_date": "2023-06-25",
-          "yield_1th": 54.76
-        },
-        {
-          "kode": "PTBA",
-          "tahun": "2022",
-          "tipe": "TAHUNAN",
-          "dps": 1094.05,
-          "harga_cum": 1998.0,
-          "div_yield": 54.76,
-          "dpr": 100.29,
-          "ex_date": "2023-06-26",
-          "cum_date": "2023-06-25",
-          "yield_1th": 54.76
-        },
-        {
-          "kode": "PTBA",
-          "tahun": "2023",
-          "tipe": "TAHUNAN",
-          "dps": 397.71,
-          "harga_cum": 2247.0,
-          "div_yield": 17.7,
-          "dpr": 75.04,
-          "ex_date": "2024-05-21",
-          "cum_date": "2024-05-20",
-          "yield_1th": 17.7
-        },
-        {
-          "kode": "PTBA",
-          "tahun": "2023",
-          "tipe": "TAHUNAN",
-          "dps": 397.71,
-          "harga_cum": 2247.0,
-          "div_yield": 17.7,
-          "dpr": 100.29,
-          "ex_date": "2024-05-21",
-          "cum_date": "2024-05-20",
-          "yield_1th": 17.7
-        },
-        {
-          "kode": "PTBA",
-          "tahun": "2024",
-          "tipe": "TAHUNAN",
-          "dps": 332.44,
-          "harga_cum": 2618.0,
-          "div_yield": 12.7,
-          "dpr": 130.72,
-          "ex_date": "2025-06-23",
-          "cum_date": "2025-06-22",
-          "yield_1th": 12.7
-        },
-        {
-          "kode": "PTBA",
-          "tahun": "2024",
-          "tipe": "TAHUNAN",
-          "dps": 332.44,
-          "harga_cum": 2618.0,
-          "div_yield": 12.7,
-          "dpr": 75.04,
-          "ex_date": "2025-06-23",
-          "cum_date": "2025-06-22",
-          "yield_1th": 12.7
-        }
-      ],
-      "ex_date_manual": "2025-06-23",
-      "cum_date_manual": "2025-06-22",
-      "dps_manual": 332.44,
-      "harga_cum": 2618.0,
-      "div_yield_cum": 12.7,
-      "dpr_manual": 75.04,
-      "yield_bersih_cum": 0.11,
-      "est_dpr": 102.02,
-      "est_dps": 259.59,
-      "est_yield_kotor": 8.89,
-      "est_yield_bersih": 8.0,
-      "est_net_income": 2929957011456,
-      "est_shares": 11514357245
     },
     {
       "kode": "INTP",
@@ -3399,18 +3408,18 @@
             "matches": []
           },
           {
-            "title": "Mirae Asset Proyeksi IHSG Tembus 5.800 pada 2027, Investor Diminta Selektif - InvestorTrust",
-            "published": "Tue, 29 Dec 2026 07:59:00 GMT",
-            "source": "InvestorTrust",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVjVNOXBFMTdEZ2J6bEd0VDNyX3c1S2cwVklZRm1DY001SUN3TU4yZHNQOThTeHl4X1RFbVNkV3lfV0sxd2JVU2FuYlZrQ294dWFqRTdoTDJ2eFVXUC1WTEVpLTlTYklJVWJEdDBjU3NUNlhfS0lpY1NuUGIxWjBRdE1sWkh2aHBjNVhPOW54OGp5ZTU3TktHbVJMWHJjQ2hHVjJuQnZuVkFPa3pOajFjWC1R?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "title": "IHSG Dibuka Menguat ke 5.175, Saham TLKM, BBRI hingga EMTK Tancap Gas - Bisnis.com - Market",
+            "published": "Tue, 29 Dec 2026 02:13:24 GMT",
+            "source": "Bisnis.com - Market",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb2ZEaG01VU1PZVJOM1dJZ3pyRUNYVWh0b29XUHJIbktOc0dBR1prSW9IZnlFRUpRd3lYNlRyNnJrV3Uta3ZadEZPajBYQkJDUV9udzA5THBIUWN6UVdxSUJYdTNNSTI4STRBYU8tUlR1WVl2VnR3Wnl1WDRMcFRSdi1TNmFFbTFFelhMeVFCVUpkd284RnljOERnOGNkM0Z4WTMzWV9OVWVwVVBya0ptVjhrdVNTVHc?oc=5&hl=en-US&gl=US&ceid=US:en",
             "origin": "Google News",
             "matches": []
           },
           {
-            "title": "Daftar Saham PER Terendah & Tertinggi LQ45 (28 Desember 2026), BBCA Naik 0,84% - kontan.co.id",
-            "published": "Mon, 28 Dec 2026 21:51:44 GMT",
-            "source": "kontan.co.id",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSlBLMmRoclBwSlpOYWJCSlpOdjdPLUxMaUd5YjV3SjNmYXhUWUphVm0tYXNjRTc3NXd6bmdvMi1xaVE2LVF5Zlc1ZV9hLXFCcUJjd3o3ZFkyaEliY0RiVVFZaFhkTjNGZG1YSVludDJHaGI3dFMxUzZPUTJqOTNkR1JvZUVPT0Qxay1STkhrY1Z5THl5RUhpS1prQjRYM1h0YVl1UU9ZdnRBTVXSAaMBQVVfeXFMTzc2czE2RTA1a0tlckV6bVFxdHFsOFp3RHVLNEcwbVlpdHBHaFJaY1pQN2V4Yy1KdkVzOUZfUWVpSWpjRmFHbGJoM3d6VE9NNGdlcjllM0JNTkhKd291Z29aZTkydkhjbklpaTB6NmR6VlVMMUFQRHJ2T1RINTNnMTJjeXZjQ294dmp4ZjFQV2I2cmczeG1KdHVPdEw2TVIwb285RQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "title": "Mirae Asset Proyeksi IHSG Tembus 5.800 pada 2027, Investor Diminta Selektif - InvestorTrust",
+            "published": "Tue, 29 Dec 2026 07:59:00 GMT",
+            "source": "InvestorTrust",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVjVNOXBFMTdEZ2J6bEd0VDNyX3c1S2cwVklZRm1DY001SUN3TU4yZHNQOThTeHl4X1RFbVNkV3lfV0sxd2JVU2FuYlZrQ294dWFqRTdoTDJ2eFVXUC1WTEVpLTlTYklJVWJEdDBjU3NUNlhfS0lpY1NuUGIxWjBRdE1sWkh2aHBjNVhPOW54OGp5ZTU3TktHbVJMWHJjQ2hHVjJuQnZuVkFPa3pOajFjWC1R?oc=5&hl=en-US&gl=US&ceid=US:en",
             "origin": "Google News",
             "matches": []
           }
@@ -3837,10 +3846,10 @@
             "matches": []
           },
           {
-            "title": "Saham PWON Naik 1,92% ke Rp318, Support Rp302 Jadi Batas - JournalArta",
-            "published": "Tue, 29 Dec 2026 08:36:34 GMT",
+            "title": "PWON Saham Ditutup Menguat Tipis 0,64% ke Rp316 di Akhir Tahun - JournalArta",
+            "published": "Thu, 31 Dec 2026 20:55:34 GMT",
             "source": "JournalArta",
-            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYjEtVFVrbFAwakIzTG56SGMxUkdoU0NfM1c0dno1eXFoa2J2Y1FwX2NvTzI1eHpaYXc2YW5CSmlCdTZIdElpdEp4SjVPQkNjMXBMd09HQVRoeUc1bEhJOTFDd1EtN2NpNWdGSF9vMHducXotNXA0TDJpSk1SdDZuV05Ga185NjdTUFowU2VKMVVQaE1iRUNEZ2VvdDlnb1MtWVFxdzctVFVfV3RkNXVn?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb2xMMHBDX0hWbWxUZlo0UERiYzdiM2hhVGlTZXpIQmNEdGxQWkVvelR1MnJaNkxIdTd3ck9QeHJ2cHFGUUhqRlB0STJYcVlyQXFQTHhkU0xaa2dsTlVKalMxQWc3WFNORlplNlVTQkZJbUtKV1dLTzUwaVp2N05Ia2tvZDFzcENHSlBvMGlOU3Y2LWVzSUlZSTBvZkt2RHNwd2gwZ2dvV1R6RklwbEJpMnp6WHFYSGNnbE0tSWRjb2dMNExP?oc=5&hl=en-US&gl=US&ceid=US:en",
             "origin": "Google News",
             "matches": []
           },
@@ -3853,10 +3862,10 @@
             "matches": []
           },
           {
-            "title": "IHSG Melemah 0,07% pada Sesi I 28 Desember 2026 - MediaKompeten",
-            "published": "Mon, 28 Dec 2026 05:19:04 GMT",
-            "source": "MediaKompeten",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBsdmZRSXNnbmVMVGJnMVQ2TEdrdmtvNmg5ZjJkOHFnNTJ1RVhLY1lmRk9KSWNmQjdUZjFDQmNCcEh6dWFMR2toN3RPRHhpSkpocDA5N0pPdUluMDM2LVFaRTVfRy02TURVOXI4VXE3b2UyWVlnVVFN?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "title": "Saham PWON Naik 1,92% ke Rp318, Support Rp302 Jadi Batas - JournalArta",
+            "published": "Tue, 29 Dec 2026 08:36:34 GMT",
+            "source": "JournalArta",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYjEtVFVrbFAwakIzTG56SGMxUkdoU0NfM1c0dno1eXFoa2J2Y1FwX2NvTzI1eHpaYXc2YW5CSmlCdTZIdElpdEp4SjVPQkNjMXBMd09HQVRoeUc1bEhJOTFDd1EtN2NpNWdGSF9vMHducXotNXA0TDJpSk1SdDZuV05Ga185NjdTUFowU2VKMVVQaE1iRUNEZ2VvdDlnb1MtWVFxdzctVFVfV3RkNXVn?oc=5&hl=en-US&gl=US&ceid=US:en",
             "origin": "Google News",
             "matches": []
           }
@@ -5605,18 +5614,35 @@
             "bobot": 5,
             "warning": "",
             "level": "korporasi"
+          },
+          {
+            "id": 4,
+            "nama": "Buyback",
+            "sentimen": "bullish",
+            "bobot": 5,
+            "warning": "",
+            "level": "korporasi"
           }
         ],
         "warnings": [],
         "total_berita": 5,
         "items": [
           {
-            "title": "Indeks Bisnis-27 Dibuka Menguat, Saham ADRO, ICBP, dan TLKM Kompak Hijau - Bisnis.com - Market",
-            "published": "Mon, 28 Dec 2026 02:23:11 GMT",
-            "source": "Bisnis.com - Market",
-            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ3gxLTJzT1d5X0ZUcFZEWUVDNlYxN3A5cHNwcm1xemFYd0VSNExUdlgzYXkwZm1UTEpzRF9uVHJzMFJDTTlfUnFHYjhremtTZHlnSllhYWI2U216QktYR1R5SDM4dTRDVWctWlNjRWxzVXYxc0V4Y1RvUENVM1JFMHVzLW9zazhFeHlKa2FtMGZJbXBuZmVrM1MwRV9ESXgtRGh3QkZKckh6RFFYdDEzR1k2SFhWSXJpSUdr?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "title": "Emiten Grup Salim serap 3,02 juta saham lewat buyback - IDNFinancials",
+            "published": "Fri, 01 Jan 2027 03:00:00 GMT",
+            "source": "IDNFinancials",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOX1BWejVJZUJLTkhtVjNGQ0FVdUxncVpLcmR4Y3FHbk1LeXpyMjJNMEpVeDl3QnFXbTQ3dFFWckpkVWRaMXpDUUU2NHhicHQwTTNkMDJCWmRxRk9hZU5aMWZ2X3QxZmFScmQzMk5xSDVINWczaDF0TWM5MnpScmN3djJHcEZmZU5IWWFtNjJ0X2dWVGtrcTJnTThRSmFrZw?oc=5&hl=en-US&gl=US&ceid=US:en",
             "origin": "Google News",
-            "matches": []
+            "matches": [
+              {
+                "id": 4,
+                "nama": "Buyback",
+                "sentimen": "bullish",
+                "bobot": 5,
+                "warning": "",
+                "level": "korporasi"
+              }
+            ]
           },
           {
             "title": "Duet Saham Murah Grup Salim di Pusaran Arus Dana Global - investor.id",
@@ -6077,6 +6103,14 @@
         "total_berita": 5,
         "items": [
           {
+            "title": "Target Cukai Rokok 2027 Turun, Saham GGRM-HMSP Masuk Radar - Bisnis.com - Market",
+            "published": "Sun, 27 Dec 2026 03:01:35 GMT",
+            "source": "Bisnis.com - Market",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVWJhMlJIeXM4VVNDdU84bkhTUDhlNktocHllVHczaENBaUNEY05wWEs0a0xORHA3dTduU3JNekRNUjlZamN1WHFna2ZEcGwxTHhYX1o3MEhfektUaE5BZHhrYWVZUmctNXZLMHFPdWd1bkpfcnRPMkRaQlVjc19PYnVvQnVTamxoYlRPUW4tUHp3N2pOQmRQa2FUbnBKTGVnYjJRVEduTEhxUHVlWGc?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "origin": "Google News",
+            "matches": []
+          },
+          {
             "title": "IHSG Berpeluang Tergelincir, Cek Rekomendasi Saham Analis 30 Desember 2026 - Liputan6.com",
             "published": "Wed, 30 Dec 2026 00:47:51 GMT",
             "source": "Liputan6.com",
@@ -6114,14 +6148,6 @@
             "published": "Wed, 30 Dec 2026 01:34:24 GMT",
             "source": "investor.id",
             "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRDY4V1haaUtKaTVGTlV1TDZtbWNLbnBTZURKVzFpamtORlRHLXpSekRrbTRWNU45YklaVVpBdXdlYXV3VGZDcG45anBiQkUxWkZ5Nlh2dGVTMVUzN3VQeTNueUs5eTVlVUc0NEhKY0FsVzd4bFVIczY1STFGQ2VhMmdiSmFFcWZ0bWVYX3FqZFpiYUhINC1mazNCUGFPUS1IdUhJ?oc=5&hl=en-US&gl=US&ceid=US:en",
-            "origin": "Google News",
-            "matches": []
-          },
-          {
-            "title": "Tekanan BREN, Kapitalisasi Saham HSC Di BEI Terkoreksi 0,88% Pada 23 Desember - Nahdlatul Wathan Online",
-            "published": "Sun, 27 Dec 2026 23:46:26 GMT",
-            "source": "Nahdlatul Wathan Online",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VZFJlV1ZjUTJvOE55LXJjS3Rzel9TREs0NEt6NWEyZWlGWFVBbFk2dHZwRS1GTDFwT3B3SThUdTNwaXpYZG5HbWJNUGtnNlIzZnJSU2ZfZUdzS3R2UnJzb3RtRXZ2RGV3QzVsTU5DQWdUa1AwZy1Ca2ZVTFZOUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
             "origin": "Google News",
             "matches": []
           }
@@ -6523,20 +6549,11 @@
       "pct": 68.2,
       "klasifikasi": "BUY",
       "news": {
-        "overall": "strong_negative",
-        "skor_normalized": 0.6,
-        "skor_korporasi": -4,
+        "overall": "negative",
+        "skor_normalized": 3.1,
+        "skor_korporasi": 0,
         "skor_makro": -3,
-        "kategori_match": [
-          {
-            "id": 7,
-            "nama": "Rugi",
-            "sentimen": "bearish",
-            "bobot": -4,
-            "warning": "",
-            "level": "korporasi"
-          }
-        ],
+        "kategori_match": [],
         "warnings": [],
         "total_berita": 5,
         "items": [
@@ -6549,14 +6566,6 @@
             "matches": []
           },
           {
-            "title": "Indeks Bisnis-27 Dibuka Menguat, Saham ADRO, ICBP, dan TLKM Kompak Hijau - Bisnis.com - Market",
-            "published": "Mon, 28 Dec 2026 02:23:11 GMT",
-            "source": "Bisnis.com - Market",
-            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ3gxLTJzT1d5X0ZUcFZEWUVDNlYxN3A5cHNwcm1xemFYd0VSNExUdlgzYXkwZm1UTEpzRF9uVHJzMFJDTTlfUnFHYjhremtTZHlnSllhYWI2U216QktYR1R5SDM4dTRDVWctWlNjRWxzVXYxc0V4Y1RvUENVM1JFMHVzLW9zazhFeHlKa2FtMGZJbXBuZmVrM1MwRV9ESXgtRGh3QkZKckh6RFFYdDEzR1k2SFhWSXJpSUdr?oc=5&hl=en-US&gl=US&ceid=US:en",
-            "origin": "Google News",
-            "matches": []
-          },
-          {
             "title": "IHSG Bakal Tertekan Lagi, tapi 6 Saham Bersiap Cuan - investor.id",
             "published": "Tue, 29 Dec 2026 01:33:04 GMT",
             "source": "investor.id",
@@ -6565,27 +6574,26 @@
             "matches": []
           },
           {
-            "title": "Indeks Bisnis-27 Ditutup Loyo, Saham Emiten Komoditas–Energi di Zona Merah - Bisnis.com - Market",
-            "published": "Mon, 28 Dec 2026 09:30:41 GMT",
-            "source": "Bisnis.com - Market",
-            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPelBvOFBTZ0w4VjhkSmhJNk4yVGdaeXFGTmhDaWV6M2JlUXRDUmJudVFDNk56b3Btd3N5dXNOMG1hSFRnVzVUM2ZkaFREN1FNT1dKTEtNbzhiYkZlNHlVUGxYSER1YlFYM182c3NkZUp6dXE1M2dLNE9mckZweFdNQ21SbzBWbld6cDJSazNCVDE1ZTJ2NF9fNHZJemIwRnBxRW9HbTgtMFl6X19kQ1dIZ0NOdVN3S2FaUVpuVU1SOUo?oc=5&hl=en-US&gl=US&ceid=US:en",
-            "origin": "Google News",
-            "matches": [
-              {
-                "id": 7,
-                "nama": "Rugi",
-                "sentimen": "bearish",
-                "bobot": -4,
-                "warning": "",
-                "level": "korporasi"
-              }
-            ]
-          },
-          {
             "title": "BEI Keluarkan 16 Saham dan ETF dari Daftar Efek Margin Januari 2027, AGRO hingga KLBF Keluar - StockWatch.id",
             "published": "Mon, 28 Dec 2026 13:05:17 GMT",
             "source": "StockWatch.id",
             "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMi1iNDBoRVBxS3ItbC1lbHNsOUpLU0h2c0hSTk8wOGJfY2tnMFN2LXA3Tk1DNm9EMVhHSEd0TlZTQjhOV3FkQmF6eTZ6bDgzU01IYlhIM2lRaTBKMkhhQWZZS19rQmVEcTNpNktOX0ZvOVI2alJKZ2tJX3RWQnlIMkpkb0cwODkwZ2Fxa2ZvYnR3dkVQZXhDRmwwZmVLWkU1cXFzYVEtU2luRDMxeGVEVHVPTW0?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "origin": "Google News",
+            "matches": []
+          },
+          {
+            "title": "IDXHealth Anjlok 40% 2026, Bagaimana Kans Saham MIKA, SILO hingga KLBF di 2027? - Katadata.co.id",
+            "published": "Mon, 28 Dec 2026 04:57:00 GMT",
+            "source": "Katadata.co.id",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSV9zTVlzMjNBWEgwaEp2Z3I1NW9ObWVnbVdzUVlhSFBOZXo4bGJDX1pUNGhXQkpad0FySWFhcXdyZWpsT3dWV3RVZzlpcnpMbWtCT1pUV3ROUVZsMllzbUtNdkZFc09oWUNzMlMtakplaDhWcExoMVdHR29Gc2RvcERWSzRSMEpjOTVGWGRTTDJuUHRtcGFVMFZIaDRKNU5ucld5NnFCNnhvRTBNemxLQzZuSFkzckY3Y1FuazRnYnRxM3daRVVV0gHMAUFVX3lxTE9SdlQtUmg1eHNLWExpS3FiOGFpV0JYQ2hIdTZ4ZkgzREVOTXhLdGl6ekVWbGZJd3ItWE1YOWhoYnFyX0hzSVBxOUc4bkxWWVd3UHpzcXNSNWloQXRGN2JXMUhYZ2dXMURjelVQMUpxdFE1RGxtcFVkbHF2eUxoeHdBeTBMLTZRdTFQd2tpQTExOUtOV0JZV19TZFJpeUhLa2xLaGZUb3p3Z3AwLXZtMFc0MzZDMGN4SWNfS2t6dFBSVzJFaGFrZlZJOWdNZQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "origin": "Google News",
+            "matches": []
+          },
+          {
+            "title": "Daftar Efek Margin BEI Januari 2027: KRAS Masuk, 16 Saham Keluar - KalderaNews",
+            "published": "Tue, 29 Dec 2026 23:18:29 GMT",
+            "source": "KalderaNews",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM3NTVkRJRnFqUU1XNnI1S1FzQjhwaVVUbjRzdlBMVGtwVXYxZm9MRlI2cmFaVnlBYkFPWG1aRzlFQXVDMHQ3QlBrVDZ5UGk0OU5oQmlUTGcteXFHTE5FVnJRWmlvdm9CNWpmV2dUekp6WWJHRnFoWnJHa2o5WHJIMVprVXRleXdKc3RQc2xiZVAxUEp0UndzY3hlTEs2dlE4?oc=5&hl=en-US&gl=US&ceid=US:en",
             "origin": "Google News",
             "matches": []
           }
@@ -7007,18 +7015,9 @@
             "bobot": 1,
             "warning": "Bisa dilutif — analisis lebih lanjut",
             "level": "korporasi"
-          },
-          {
-            "id": 6,
-            "nama": "Akuisisi",
-            "sentimen": "bullish",
-            "bobot": 3,
-            "warning": "Tergantung valuasi — cek detail",
-            "level": "korporasi"
           }
         ],
         "warnings": [
-          "Tergantung valuasi — cek detail",
           "Bisa dilutif — analisis lebih lanjut"
         ],
         "total_berita": 5,
@@ -7074,21 +7073,12 @@
             ]
           },
           {
-            "title": "IHSG Diprediksi Konsolidasi pada Pekan Terakhir 2026, Simak Rekomendasi Saham Berikut - kontan.co.id",
-            "published": "Sun, 27 Dec 2026 22:30:10 GMT",
-            "source": "kontan.co.id",
-            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUlQ4QVpKaW9QZDFBdTBaQnRnUHk2ZnBQY2d3UUUtYVJ4OGstbVMzWWhUdUZWZzBKdk05UjhJR0c2M1Fhd1NLYVFlOHFaZUYwVE1qeU1ONk54YTZ2UHVWU0l5d3FqWFVaeThNQzhTV1JCdWFEcS1XWWtpWnJJUGRabnRLbkFXZFpUY1M2TWR1enhEVmR3MzRSdEtYcjY4UXVtdm8xS0RWVzZWVUpkQ0ZReWpnY2J6bTlLQVNobtIBtAFBVV95cUxOb1Jwb25pZEFNS1J3VHdYeFFRd3VpSXZnRlpsX05DUkM3bWVDMDExUURld1ZFeDRrN25fLV9reUpiQWNWVVg3UWRsdXJJU3RRbDc0YmpVdDBxZnlCZFZid0FPdG8xSlcxUS1QMGNaQm1aUnQwaWVWQmZoNS1LazJHQ2YtQ0N0ZHRua2JmTHVNY19ia0NpOGc0TkkwdlJOZmsycFlhWXROTnExZFppVGZyNnZaa2s?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "title": "Analis Soroti Empat Saham untuk Investasi Menjelang 2027 - cwibc.co.id",
+            "published": "Tue, 29 Dec 2026 07:58:03 GMT",
+            "source": "cwibc.co.id",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZN1ZBRFZJRE14ZEdNa2VrTFhzejMwSkZUd3hqUkdhWVpxSlRJam1ub3RoQ0trd1l2MGRyWVdFelVqQXJwU1BiYlNCbzl4WWF2S2Q0LXBteE5NZlp2Sm4yWGd5a21GQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
             "origin": "Google News",
-            "matches": [
-              {
-                "id": 6,
-                "nama": "Akuisisi",
-                "sentimen": "bullish",
-                "bobot": 3,
-                "warning": "Tergantung valuasi — cek detail",
-                "level": "korporasi"
-              }
-            ]
+            "matches": []
           }
         ]
       }
@@ -7494,19 +7484,19 @@
         "skor_makro": -3,
         "kategori_match": [
           {
-            "id": 2,
-            "nama": "Rights Issue",
-            "sentimen": "neutral",
-            "bobot": 1,
-            "warning": "Bisa dilutif — analisis lebih lanjut",
-            "level": "korporasi"
-          },
-          {
             "id": 1,
             "nama": "Dividen",
             "sentimen": "bullish",
             "bobot": 4,
             "warning": "",
+            "level": "korporasi"
+          },
+          {
+            "id": 2,
+            "nama": "Rights Issue",
+            "sentimen": "neutral",
+            "bobot": 1,
+            "warning": "Bisa dilutif — analisis lebih lanjut",
             "level": "korporasi"
           }
         ],
@@ -7522,6 +7512,23 @@
             "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQWlkN3Q0RThLNUtnRG5fUXBVbzl2SGFuRkY1azhVVTdNZDNhQTZ1Z2djdEFHeGY5b1ZjOGlMa2NUTXVBUzFUMjRkT2VZSm5EeVNhQ19vaHlXbDluZngyN0hjaHUtMHpiOThlSVlxbmVOU2RXWlppbVNHR1ZVUGdqbHNST01GY3F6dGxyeEFEV2VPY3M1OUJxRXJFVjRnOEwtX253ZDNVWDktQUMzTGd3WnFTRC3SAawBQVVfeXFMTlNYcnNDbVlYWnc5Q0s1Qi13c244X1U5ZzN1cWZISko4cHh0a2hHRjEzTWxhdUJtd3kwb1UxWEVIQW9oU0FwY1RKdGV6UU1JdzdhbE5SY09wdE9wekRCajRGWDJObEFSZUdfZk5yVzQ1dTFmUXhabGE3TTZ4Rm1NSk12VFR6S3UwelpGUmhvUnRKWTdXQndrRk43VENrSnVIeXRMV3prUk5hM0lEWQ?oc=5&hl=en-US&gl=US&ceid=US:en",
             "origin": "Google News",
             "matches": []
+          },
+          {
+            "title": "Saham Murah Tak Pelit Dividen, Terungkap Nama-Namanya - investor.id",
+            "published": "Mon, 28 Dec 2026 10:03:00 GMT",
+            "source": "investor.id",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZGV1VTVjcFM0TzZkMVBVeU1GaktDNjE3djdveFUyVkhPSlp1Q3lDWU1DbjdnU0Z3M2xTODV3Sl94RDFTSFNXZ3hUZHJSMTlSbUhINmM1Y2dfX2dqRm5NbFpGeHYySzBFblF3YThSZXZQOEN3QmhkU1ViV2p4M2dBS0kzMWhpenFyUkRWd3F3?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "origin": "Google News",
+            "matches": [
+              {
+                "id": 1,
+                "nama": "Dividen",
+                "sentimen": "bullish",
+                "bobot": 4,
+                "warning": "",
+                "level": "korporasi"
+              }
+            ]
           },
           {
             "title": "Pergerakan Saham LQ45 Terpapar: Valuasi Murah Belum Jamin Kenaikan - Sorot Indonesia",
@@ -7552,23 +7559,6 @@
                 "sentimen": "neutral",
                 "bobot": 1,
                 "warning": "Bisa dilutif — analisis lebih lanjut",
-                "level": "korporasi"
-              }
-            ]
-          },
-          {
-            "title": "Saham Murah Tak Pelit Dividen, Terungkap Nama-Namanya - investor.id",
-            "published": "Mon, 28 Dec 2026 10:03:00 GMT",
-            "source": "investor.id",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcTZpaXdNODZDNGZWMVJ5YVZKVjM2UDNqU2lYT1B2Q2lsWWVHOG9HZDRqZ0tfME5TM3pBU2dKT3dRUWRseXhaME5GYzk1dDRndXNaXzlWOFE4Y0oyU2NRc1FJa2NpSE1Wa2RkVkxJbGN2TUY3V0l1WHNMVGVqM19WSmQ2MllIdms0VGdDeGlHdkRQbGs?oc=5&hl=en-US&gl=US&ceid=US:en",
-            "origin": "Google News",
-            "matches": [
-              {
-                "id": 1,
-                "nama": "Dividen",
-                "sentimen": "bullish",
-                "bobot": 4,
-                "warning": "",
                 "level": "korporasi"
               }
             ]
@@ -8176,6 +8166,470 @@
       "div_yield_cum": 9.17,
       "dpr_manual": null,
       "yield_bersih_cum": 0.08
+    },
+    {
+      "kode": "ITMG",
+      "nama": "PT Indo Tambangraya Megah Tbk",
+      "sektor": "Energy",
+      "harga": 26975.0,
+      "change_pct": -0.09,
+      "ma20": 27885.0,
+      "ma50": 24829.0,
+      "rsi": 51.9,
+      "macd_line": 548.72,
+      "macd_signal": 940.69,
+      "macd_bullish": false,
+      "vol_ratio": 0.26,
+      "above_ma20": false,
+      "above_ma50": true,
+      "golden_cross": true,
+      "bullish_candle": false,
+      "body_ratio": 0.41,
+      "pbv": 15970.99,
+      "per": 9.32,
+      "roe": 10.13,
+      "der": 4.65,
+      "dps": 738.0,
+      "yield_kotor": 2.74,
+      "yield_bersih": 2.47,
+      "div_history": [
+        {
+          "tanggal": "2023-04-11",
+          "dps": 6416.0
+        },
+        {
+          "tanggal": "2023-09-12",
+          "dps": 2660.0
+        },
+        {
+          "tanggal": "2024-04-17",
+          "dps": 1747.0
+        },
+        {
+          "tanggal": "2024-09-10",
+          "dps": 1228.0
+        },
+        {
+          "tanggal": "2025-04-21",
+          "dps": 2245.0
+        },
+        {
+          "tanggal": "2025-11-13",
+          "dps": 738.0
+        }
+      ],
+      "div_years": 3,
+      "div_konsisten": true,
+      "ex_date": "2025-11-13",
+      "cum_date": "2025-11-12",
+      "days_to_cum": -152,
+      "price_history": [
+        {
+          "date": "2026-02-23",
+          "open": 22500.0,
+          "high": 22650.0,
+          "low": 22500.0,
+          "close": 22625.0,
+          "vol": 721300
+        },
+        {
+          "date": "2026-02-24",
+          "open": 22600.0,
+          "high": 22650.0,
+          "low": 22500.0,
+          "close": 22650.0,
+          "vol": 1149100
+        },
+        {
+          "date": "2026-02-25",
+          "open": 22650.0,
+          "high": 22650.0,
+          "low": 22500.0,
+          "close": 22575.0,
+          "vol": 1005600
+        },
+        {
+          "date": "2026-02-26",
+          "open": 22550.0,
+          "high": 22675.0,
+          "low": 22325.0,
+          "close": 22450.0,
+          "vol": 1855500
+        },
+        {
+          "date": "2026-02-27",
+          "open": 22450.0,
+          "high": 22775.0,
+          "low": 22250.0,
+          "close": 22775.0,
+          "vol": 1892300
+        },
+        {
+          "date": "2026-03-02",
+          "open": 22775.0,
+          "high": 23500.0,
+          "low": 22725.0,
+          "close": 23500.0,
+          "vol": 5014000
+        },
+        {
+          "date": "2026-03-03",
+          "open": 24025.0,
+          "high": 25000.0,
+          "low": 23725.0,
+          "close": 25000.0,
+          "vol": 8806300
+        },
+        {
+          "date": "2026-03-04",
+          "open": 25100.0,
+          "high": 25875.0,
+          "low": 24450.0,
+          "close": 25000.0,
+          "vol": 11958000
+        },
+        {
+          "date": "2026-03-05",
+          "open": 24900.0,
+          "high": 25975.0,
+          "low": 24650.0,
+          "close": 25975.0,
+          "vol": 6643300
+        },
+        {
+          "date": "2026-03-06",
+          "open": 26100.0,
+          "high": 27175.0,
+          "low": 25750.0,
+          "close": 26975.0,
+          "vol": 8683800
+        },
+        {
+          "date": "2026-03-09",
+          "open": 27000.0,
+          "high": 28300.0,
+          "low": 26575.0,
+          "close": 28300.0,
+          "vol": 13040800
+        },
+        {
+          "date": "2026-03-10",
+          "open": 27800.0,
+          "high": 28150.0,
+          "low": 27000.0,
+          "close": 28025.0,
+          "vol": 8255200
+        },
+        {
+          "date": "2026-03-11",
+          "open": 27200.0,
+          "high": 27750.0,
+          "low": 26000.0,
+          "close": 26250.0,
+          "vol": 6949700
+        },
+        {
+          "date": "2026-03-12",
+          "open": 26550.0,
+          "high": 27775.0,
+          "low": 26550.0,
+          "close": 27725.0,
+          "vol": 7123500
+        },
+        {
+          "date": "2026-03-13",
+          "open": 27700.0,
+          "high": 28000.0,
+          "low": 27325.0,
+          "close": 27725.0,
+          "vol": 4222200
+        },
+        {
+          "date": "2026-03-16",
+          "open": 27625.0,
+          "high": 27875.0,
+          "low": 27000.0,
+          "close": 27825.0,
+          "vol": 4073900
+        },
+        {
+          "date": "2026-03-17",
+          "open": 27750.0,
+          "high": 28100.0,
+          "low": 27525.0,
+          "close": 28000.0,
+          "vol": 6875400
+        },
+        {
+          "date": "2026-03-25",
+          "open": 28000.0,
+          "high": 30150.0,
+          "low": 27950.0,
+          "close": 30050.0,
+          "vol": 9429900
+        },
+        {
+          "date": "2026-03-26",
+          "open": 30050.0,
+          "high": 30700.0,
+          "low": 29250.0,
+          "close": 29500.0,
+          "vol": 5321200
+        },
+        {
+          "date": "2026-03-27",
+          "open": 29650.0,
+          "high": 29725.0,
+          "low": 28325.0,
+          "close": 28825.0,
+          "vol": 4104500
+        },
+        {
+          "date": "2026-03-30",
+          "open": 29500.0,
+          "high": 30300.0,
+          "low": 29400.0,
+          "close": 30075.0,
+          "vol": 6757500
+        },
+        {
+          "date": "2026-03-31",
+          "open": 30200.0,
+          "high": 30250.0,
+          "low": 29100.0,
+          "close": 29725.0,
+          "vol": 4610000
+        },
+        {
+          "date": "2026-04-01",
+          "open": 29150.0,
+          "high": 29400.0,
+          "low": 27650.0,
+          "close": 27775.0,
+          "vol": 7678700
+        },
+        {
+          "date": "2026-04-02",
+          "open": 27500.0,
+          "high": 28200.0,
+          "low": 27050.0,
+          "close": 27325.0,
+          "vol": 7979300
+        },
+        {
+          "date": "2026-04-06",
+          "open": 27900.0,
+          "high": 27900.0,
+          "low": 26600.0,
+          "close": 26650.0,
+          "vol": 3313300
+        },
+        {
+          "date": "2026-04-07",
+          "open": 27300.0,
+          "high": 27300.0,
+          "low": 26150.0,
+          "close": 26650.0,
+          "vol": 2692200
+        },
+        {
+          "date": "2026-04-08",
+          "open": 26100.0,
+          "high": 26450.0,
+          "low": 25025.0,
+          "close": 26175.0,
+          "vol": 5005100
+        },
+        {
+          "date": "2026-04-09",
+          "open": 26250.0,
+          "high": 27175.0,
+          "low": 26250.0,
+          "close": 27125.0,
+          "vol": 4225300
+        },
+        {
+          "date": "2026-04-10",
+          "open": 27125.0,
+          "high": 27150.0,
+          "low": 26775.0,
+          "close": 27000.0,
+          "vol": 1683900
+        },
+        {
+          "date": "2026-04-13",
+          "open": 27250.0,
+          "high": 27500.0,
+          "low": 26825.0,
+          "close": 26975.0,
+          "vol": 1478600
+        }
+      ],
+      "ma20_history": [
+        22206.0,
+        22214.0,
+        22210.0,
+        22222.0,
+        22265.0,
+        22330.0,
+        22482.0,
+        22638.0,
+        22835.0,
+        23081.0,
+        23390.0,
+        23694.0,
+        23905.0,
+        24186.0,
+        24460.0,
+        24750.0,
+        25040.0,
+        25425.0,
+        25770.0,
+        26088.0,
+        26460.0,
+        26814.0,
+        27074.0,
+        27318.0,
+        27511.0,
+        27669.0,
+        27728.0,
+        27834.0,
+        27885.0,
+        27885.0
+      ],
+      "ma50_history": [
+        22032.0,
+        22045.0,
+        22056.0,
+        22067.0,
+        22084.0,
+        22120.0,
+        22185.0,
+        22254.0,
+        22350.0,
+        22462.0,
+        22602.0,
+        22730.0,
+        22824.0,
+        22942.0,
+        23056.0,
+        23173.0,
+        23296.0,
+        23456.0,
+        23608.0,
+        23744.0,
+        23906.0,
+        24060.0,
+        24177.0,
+        24286.0,
+        24380.0,
+        24470.0,
+        24548.0,
+        24644.0,
+        24736.0,
+        24829.0
+      ],
+      "net_income": 190940000,
+      "shares_outstanding": 1123887100,
+      "last_updated": "2026-04-13 14:41:31",
+      "flags": [],
+      "skor_detail": {
+        "yield_bersih_4pct": 0,
+        "yield_tidak_abnormal": 1,
+        "div_konsisten_3thn": 1,
+        "div_konsisten_5thn": 0,
+        "dividen_aktif": 1,
+        "pbv_wajar": 0,
+        "per_wajar": 1,
+        "roe_positif": 1,
+        "der_aman": 1,
+        "above_ma20": 0,
+        "above_ma50": 1,
+        "golden_cross": 1,
+        "rsi_ideal": 1,
+        "rsi_tidak_overbought": 1,
+        "macd_bullish": 0,
+        "volume_normal": 0,
+        "volume_momentum": 0,
+        "candle_bullish": 0,
+        "candle_body_kuat": 1,
+        "upcoming_dividen": 1,
+        "news_positif": 1,
+        "news_tidak_major_neg": 1
+      },
+      "total_skor": 14,
+      "skor_maks": 22,
+      "pct": 63.6,
+      "klasifikasi": "BUY",
+      "news": {
+        "overall": "positive",
+        "skor_normalized": 5.6,
+        "skor_korporasi": 4,
+        "skor_makro": -3,
+        "kategori_match": [
+          {
+            "id": 1,
+            "nama": "Dividen",
+            "sentimen": "bullish",
+            "bobot": 4,
+            "warning": "",
+            "level": "korporasi"
+          }
+        ],
+        "warnings": [],
+        "total_berita": 5,
+        "items": [
+          {
+            "title": "ITMG, SMAR, PTBA, BUMI, AALI Jadi Saham Paling Terdampak Tarif DSI - Bisnis.com - Market",
+            "published": "Sat, 26 Dec 2026 21:56:21 GMT",
+            "source": "Bisnis.com - Market",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTW01dzRxTkFoZE9Yc3VkYU4tTlJWN095RXZrUTA3QVJoSzh5Wm00LVcyTS1JeGpZV0xLSzNKRkVnS0ROTklnLXJwT2pVMHBkV2tHVl9JRE94Qk1TMGU2MEVGa3p6ZXZIYjFTdk0ySmpjQk00dl92ZlRGM0V6VFpmaWlodHI4MjU3OEk3aHptSDZiQllIOEtTRVFCdDUteTlGV2I1ai1rUGNDR2E0MlNGQ1dVak4?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "origin": "Google News",
+            "matches": []
+          },
+          {
+            "title": "ITMG Alihkan PLTS 2,2 MWp Senilai Rp33,6 Miliar ke Anak Usaha Tambang - Emitennews.com",
+            "published": "Thu, 31 Dec 2026 06:00:00 GMT",
+            "source": "Emitennews.com",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUTlqNzVTMDZKel95NHUteEozTFRERWl4cFZ4SlB4aFRKa1doVWhUWU55azRmZ2QzOVdlVjVlczRvLTZPdlBiXzVHNEY3bU0zdGRfNm5GZ21HUEU5NWhzanFpYy1uM3VqNm44VWZ1c1lZUnNiS2Z3aFhGNzYxQU01U1NkSHZyUmhCZjk0VEdIQ2J2cjdaQXZzTElSajB5RVp5?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "origin": "Google News",
+            "matches": []
+          },
+          {
+            "title": "Intip Rekomendasi Saham AADI, ADRO, ITMG dan PTBA untuk Perdagangan Senin (28/12) - kontan.co.id",
+            "published": "Sun, 27 Dec 2026 04:51:30 GMT",
+            "source": "kontan.co.id",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeGNMczRCaXMwMC13NWtwdTJRU3JVXzRiM3g5bHF2d3h5NVNGNXpMQk1ENmUzUUs4NWxITURLRWNJZ2k4bExfMFVPMDg1WkpYcTZwTDdnNlNEc0x3eFVya2N0Q2NFVUZZX3lZay1RV3FHcW03QVFhblYzandSTkFBR2N0UzRkUVJ3MjR0NHhaTHRLMHZsNDZhcE5kQ3prQW1rTk1MOHM4TGd5RHhYZEp0Z3FR0gGqAUFVX3lxTE5wUWNVLVFndUVDYVpWZW9QYklBa0FVZWRVX1VFQmRZZ1R6bDRlazJvd2VMc2phZGdsYmpJcDRrbThfdW1OeW5qMU5NVC1nUm9Ec1MtMFlJRENDUUZudTRuRzVBV2ZIQWZXd3VwOFNZRnE1N1RZN0IzaXUxcGlNUGVGRVRLV0NYeUpoU21CVXZnWjVvZ3NCNXA1a0pDOHNob2k1Y1k0WU9aLWF3?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "origin": "Google News",
+            "matches": []
+          },
+          {
+            "title": "Anak Usaha ITMG Lakukan Transaksi Afiliasi Penjualan Aset PLTS Senilai Rp33,6 Miliar - PintarSaham",
+            "published": "Wed, 30 Dec 2026 01:11:08 GMT",
+            "source": "PintarSaham",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNkJDWVA4MldhNy0wUGoxbV94OXRHSFExLXl3cEJ1NGUwVUE5TEtiTTdNYmtUX1lGdzJJcHhNNUtvc211SDZGblRoekFIZEJPcEJhM1Q2dG80WWxlYUk3ZkhOY0NZQUlxMWZBUXBFWkp3SmxLdTliWnVGTXVWSUlRejE5Sl9ITE5WV2RHQVo3N05Pc0xvUmtESmxyOUthT3dBZUZCVjEtV1NqbTQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "origin": "Google News",
+            "matches": []
+          },
+          {
+            "title": "Saham Batu Bara: Daftar Emiten dan Dividennya - Pintu",
+            "published": "Mon, 28 Dec 2026 16:22:10 GMT",
+            "source": "Pintu",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TTG9tQmZBQ0xnNXQ4R3VTWlFvRmpxeXV3YnhZVzgwankwQjlGcmFQamtWc05QWWtJMUVnMG9uaWd5REt5VUsya2F6bERmRUtNN2c?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "origin": "Google News",
+            "matches": [
+              {
+                "id": 1,
+                "nama": "Dividen",
+                "sentimen": "bullish",
+                "bobot": 4,
+                "warning": "",
+                "level": "korporasi"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "kode": "EXCL",
@@ -9085,6 +9539,14 @@
             "matches": []
           },
           {
+            "title": "Sambut Perdagangan Perdana 2027, Simak Rekomendasi ADMR, BRPT dan ISAT Senin (4/1) - kontan.co.id",
+            "published": "Wed, 30 Dec 2026 11:53:49 GMT",
+            "source": "kontan.co.id",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNenpPLUEycXNWdEM3LVJjcW01Y2xxZXVCYmpyamJzZGhabW15bGd6SXU3NXk3eEtUc2M4aVZWLTd3aUVyOHZOQjVoMU8tdUMzV0Z0YTNaZXpVaTNfTDhpS2dpaFlKaXhlcnBHcUc4S0lhWUNZb2FCbldxT0NNZjBPYVRxWXFFU0daZWpLT24xSjh2SmxocGtJMTJwdDJEb3Z6LUdZdGd5SmJSZE5vdm1kQ2NCa9IBqwFBVV95cUxOamZxTUdWWG9meWs0Vm5fbm5nMGRFb2w1MEI4YVRJOGJNcjBIT0NLQ2NaSzAtRjZxclJnN01mbVpERW9CZ2pZa0JBNll3Nm13cURZMUlVWGM0VWJodkJONGZDLWhSMUZUelNzblhINVJVckNiRVNXZUN0OXJQeHRNMUxrWHFvVG5NYzhmdG81OFJ0VVdOSjRYSnV1X2dYMEtWbU1MYUE3S09ocWM?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "origin": "Google News",
+            "matches": []
+          },
+          {
             "title": "Saham ISAT Milik Siapa? Profil, Dividen & Harga 1 Lot - Pluang",
             "published": "Wed, 30 Dec 2026 02:59:24 GMT",
             "source": "Pluang",
@@ -9102,18 +9564,10 @@
             ]
           },
           {
-            "title": "Sambut Perdagangan Perdana 2027, Simak Rekomendasi ADMR, BRPT dan ISAT Senin (4/1) - kontan.co.id",
-            "published": "Wed, 30 Dec 2026 11:53:49 GMT",
-            "source": "kontan.co.id",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNenpPLUEycXNWdEM3LVJjcW01Y2xxZXVCYmpyamJzZGhabW15bGd6SXU3NXk3eEtUc2M4aVZWLTd3aUVyOHZOQjVoMU8tdUMzV0Z0YTNaZXpVaTNfTDhpS2dpaFlKaXhlcnBHcUc4S0lhWUNZb2FCbldxT0NNZjBPYVRxWXFFU0daZWpLT24xSjh2SmxocGtJMTJwdDJEb3Z6LUdZdGd5SmJSZE5vdm1kQ2NCa9IBqwFBVV95cUxOamZxTUdWWG9meWs0Vm5fbm5nMGRFb2w1MEI4YVRJOGJNcjBIT0NLQ2NaSzAtRjZxclJnN01mbVpERW9CZ2pZa0JBNll3Nm13cURZMUlVWGM0VWJodkJONGZDLWhSMUZUelNzblhINVJVckNiRVNXZUN0OXJQeHRNMUxrWHFvVG5NYzhmdG81OFJ0VVdOSjRYSnV1X2dYMEtWbU1MYUE3S09ocWM?oc=5&hl=en-US&gl=US&ceid=US:en",
-            "origin": "Google News",
-            "matches": []
-          },
-          {
             "title": "IHSG Ditutup Turun ke 5.173, Saham BBCA, ISAT hingga MAPI Tancap Gas - Bisnis.com - Market",
             "published": "Mon, 28 Dec 2026 09:15:04 GMT",
             "source": "Bisnis.com - Market",
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVU9abXZjREVvSWVjQXJoTnFRX2JUOXhxQUplZ2hfbkRmRnFuQmZnTnFIMFZ6eE13ZmJsX2tfTGIwWmlmaXdUczA0SWZDeW1EREpjWUtWSmZyR2RMdnhfSVVLUV9jeXF3YjY4QUQ1Z3pNR3pIV1lGSkFiTWlVMllXYXo5QU1neUFvbDJEbFZFcWJVcXY3T2UyQjZfNklYOHFsdDdrMzFUR2UwSm5GQmFVajgzTmY0QQ?oc=5",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVU9abXZjREVvSWVjQXJoTnFRX2JUOXhxQUplZ2hfbkRmRnFuQmZnTnFIMFZ6eE13ZmJsX2tfTGIwWmlmaXdUczA0SWZDeW1EREpjWUtWSmZyR2RMdnhfSVVLUV9jeXF3YjY4QUQ1Z3pNR3pIV1lGSkFiTWlVMllXYXo5QU1neUFvbDJEbFZFcWJVcXY3T2UyQjZfNklYOHFsdDdrMzFUR2UwSm5GQmFVajgzTmY0QQ?oc=5&hl=en-US&gl=US&ceid=US:en",
             "origin": "Google News",
             "matches": []
           }
@@ -9543,7 +9997,7 @@
             "title": "IHSG Sepekan Terkoreksi Tipis: Saham BBCA Hingga ASII Dikantongi Asing di Akhir Pekan - Sinar Harapan - Sinar Harapan",
             "published": "Sun, 27 Dec 2026 00:59:12 GMT",
             "source": "Sinar Harapan",
-            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV3BsaEFLbXpVb2hnOWNMbFc2R1d4QnF4dUdmMkFoNEhBTkpuY1BfcDVVTEtHQWZFTWh1eTFDMlg0WXVJUUVhSlhCR2FwV2dpa00xVEJ0aHJCekNmOXNvc3FpalowaEpSZGlTRlVHZURKTmRQM1pfblZBNDdlMnZLdUVCbTB5WF9rNHo3S2Q5REphbExIeEdiTmpYWXNTVkpGUERobGFyT2tpeksyTXk4Z0FRODN5ZnVLX3UyZm9kRUFyamFiMVlfeWJjNVjSAdIBQVVfeXFMT25WSTBaSTJBNGNvTlREcjVVbnhWQm9YTlo2Y21HZWpiTmR4UmRlUmI0OThPcXk0Yi1vRnVUdG9aMTBhMm1oVVZyaUlhWlRJRnJYZ0l6LURBS0wtU2dOTERiUUw4czg0d0c5dWFCLUtxMEhaT2VCaDA2SEd3NXN2UVI2d1dFZ1dobFNaa1FQYmNPNWxTTHJEQWU2ZkQ0aTQ5N2djUS1yMzZkcUM4QUpwZVNFV2MyMWhqcmN1Q1B4TE5pYnRIc2NzLURBUmRLdThBM1JB?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV3BsaEFLbXpVb2hnOWNMbFc2R1d4QnF4dUdmMkFoNEhBTkpuY1BfcDVVTEtHQWZFTWh1eTFDMlg0WXVJUUVhSlhCR2FwV2dpa00xVEJ0aHJCekNmOXNvc3FpalowaEpSZGlTRlVHZURKTmRQM1pfblZBNDdlMnZLdUVCbTB5WF9rNHo3S2Q5REphbExIeEdiTmpYWXNTVkpGUERobGFyT2tpeksyTXk4Z0FRODN5ZnVLX3UyZm9kRUFyamFiMVlfeWJjNVjSAdIBQVVfeXFMT25WSTBaSTJBNGNvTlREcjVVbnhWQm9YTlo2Y21HZWpiTmR4UmRlUmI0OThPcXk0Yi1vRnVUdG9aMTBhMm1oVVZyaUlhWlRJRnJYZ0l6LURBS0wtU2dOTERiUUw4czg0d0c5dWFCLUtxMEhaT2VCaDA2SEd3NXN2UVI2d1dFZ1dobFNaa1FQYmNPNWxTTHJEQWU2ZkQ0aTQ5N2djUS1yMzZkcUM4QUpwZVNFV2MyMWhqcmN1Q1B4TE5pYnRIc2NzLURBUmRLdThBM1JB?oc=5",
             "origin": "Google News",
             "matches": []
           },
@@ -9970,18 +10424,18 @@
         "total_berita": 5,
         "items": [
           {
-            "title": "Gerak IHSG Terbatas, Angkut Saham ANTM, AKRA, dan TAPG - Emitennews.com",
-            "published": "Mon, 28 Dec 2026 23:40:00 GMT",
-            "source": "Emitennews.com",
-            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUnR1RnR6T3prOHd1elhGWmhNM1lnZWJZTExIMFZIME5MUzItQ19yMlBveFZiaWRBSk9WRXJYcHVFMnR1VTFCdnM5Z1phOTJfcWVGVldQRVVFLWVpUVJ0ZVd1OWtnMkhEWTdveFk3ck9pU0ZlX1g5NVZUZE1GVUlWaUVmS1Rrdw?oc=5&hl=en-US&gl=US&ceid=US:en",
-            "origin": "Google News",
-            "matches": []
-          },
-          {
             "title": "Target Baru Saham ANTM, Bisa Melesat 61% - Market - Bloomberg Technoz",
             "published": "Mon, 28 Dec 2026 03:40:00 GMT",
             "source": "Bloomberg Technoz",
             "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZTRlci1xa0RmNE9NakkzOFFicE1fdGw2c2cweHFwcjlkT1NCWmJkdkktd0dsT0xwdy1pdlc4M2RYc3N1eU92VTRfRDhFeXpYQjdla0xoZGoxbTRTYVp6b1NNOFpxNjcyeGVRZ0tXcW5pczBQbXd1Wl9nUnFmejlUaEtDanVJVk5oNl9uX2lycm42c0FV?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "origin": "Google News",
+            "matches": []
+          },
+          {
+            "title": "Gerak IHSG Terbatas, Angkut Saham ANTM, AKRA, dan TAPG - Emitennews.com",
+            "published": "Mon, 28 Dec 2026 23:40:00 GMT",
+            "source": "Emitennews.com",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUnR1RnR6T3prOHd1elhGWmhNM1lnZWJZTExIMFZIME5MUzItQ19yMlBveFZiaWRBSk9WRXJYcHVFMnR1VTFCdnM5Z1phOTJfcWVGVldQRVVFLWVpUVJ0ZVd1OWtnMkhEWTdveFk3ck9pU0ZlX1g5NVZUZE1GVUlWaUVmS1Rrdw?oc=5&hl=en-US&gl=US&ceid=US:en",
             "origin": "Google News",
             "matches": []
           },
@@ -10591,8 +11045,8 @@
       "klasifikasi": "BUY",
       "news": {
         "overall": "positive",
-        "skor_normalized": 6.2,
-        "skor_korporasi": 5,
+        "skor_normalized": 5.6,
+        "skor_korporasi": 4,
         "skor_makro": -3,
         "kategori_match": [
           {
@@ -10602,19 +11056,9 @@
             "bobot": 4,
             "warning": "",
             "level": "korporasi"
-          },
-          {
-            "id": 2,
-            "nama": "Rights Issue",
-            "sentimen": "neutral",
-            "bobot": 1,
-            "warning": "Bisa dilutif — analisis lebih lanjut",
-            "level": "korporasi"
           }
         ],
-        "warnings": [
-          "Bisa dilutif — analisis lebih lanjut"
-        ],
+        "warnings": [],
         "total_berita": 5,
         "items": [
           {
@@ -10635,10 +11079,26 @@
             ]
           },
           {
-            "title": "BBCA Diburu pada Desember, Ada Saham Lain yang Diborong sepanjang 2026 - investor.id",
-            "published": "Thu, 24 Dec 2026 23:00:00 GMT",
+            "title": "Net Sell 2026 Rp 132 T, Ini Saham Paling Diobral dan Diborong Asing - investor.id",
+            "published": "Tue, 29 Dec 2026 13:38:08 GMT",
             "source": "investor.id",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT2dpOGdxYTdvUXptcU5WN2RsektMZHMtNHlkWTQ0aFBDTUtDMjBwNXRTZUs1TjZ3TVI0dDlWS05tODR4TXBEa1Z5TjNOQlBIdm45ekFMbGZpX0ZOMDRrSVVuaVBvLTdiRTZkRWp5V2tpeHBPdURxbE9pNUpnOGZtNHE4Z1lVVVJaMDhiQXlmMklMeU8xeG92eTFpdEk3YUNXY3BfTmFB?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMEpzdjd0UTQ2T0RTWTdqbW1vTUtVR19OM0p5QmxWRkh0TGs5X0c5ZV80SjY1NE5JTmRrem9IdkRRYkFsQkNIcVN4VWNyaXExUERZeFIwRTdSdWtIMWttdURWc2stdGpVUmNWLUJ5RzFkLTE4d0VLbUdNN1QzVHVWbmVCS25iQXRXdHRDZVVuYUI1VzZtZkFZR2xzV19fNW5ydHc?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "origin": "Google News",
+            "matches": []
+          },
+          {
+            "title": "Investor asing lepas saham senilai Rp103,94 triliun, BBCA terbesar - IDNFinancials",
+            "published": "Thu, 31 Dec 2026 07:20:00 GMT",
+            "source": "IDNFinancials",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS19BVllUUjJIcHlUcUxYNXoxcTBNVE1lRENfdU1INmgzaWFPenRCQnBVTHQ3Y0xVc3ZsT2VKQ2FQSWxZZU5UM0lPZmt6eUk0QmQ4QU1SZDhzM3d2NDhxOGdESy1Tc3ZIblBrMlFDR0kzeTEzb0xRMWJ3TW16M2RLSHMtckdudXFzYmVRbnIzR2o1WVNOM3JOOTM2SDd5NVVwckpGNlN1WG01ZzFvX2c?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "origin": "Google News",
+            "matches": []
+          },
+          {
+            "title": "PNBP Tambang dan Ramalan Nasib BYAN, AADI, ITMG, ANTM, NCKL, MBMA, INCO, Hingga TINS - Bisnis Indonesia Premium",
+            "published": "Wed, 30 Dec 2026 08:15:00 GMT",
+            "source": "Bisnis Indonesia Premium",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOamVqVVczblZGYURiRWdQNk5WMXFlVkVxQ3NHenl5cnlRZ3hid21sYUM1LUZ5ZklONHM2TWIwc0daVFpwcHpaY0x0ZXJLVTJpaXJhaS02U3I0T3VHQVBZMDhTSHo2akprQS12b0duQXQ5QlZjdEZ2dE5Xc3IwZHN5dlhPa0hqOEw1U2RPdFlBSklWR2FOWlFfWTFpV2VOTE8xQTVtS2dzVDllWEM5U1hfRnVfSjYxd1pnMy1UWjhxeWdXMnMtUnZOcGVB?oc=5&hl=en-US&gl=US&ceid=US:en",
             "origin": "Google News",
             "matches": []
           },
@@ -10647,31 +11107,6 @@
             "published": "Wed, 30 Dec 2026 02:30:00 GMT",
             "source": "Bloomberg Technoz",
             "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRjJoLUxnNUFLYjUwa2Voc19DY2xLTG1BaGZEYUxDMWZmRVg4WDdNSnpLSlI1MXZyUGYyalp3TkFqTkRFSFRGNEhUVDVGaTNvOFdGWjlvbHpXZDlseXBKRXBYV0Q2LUFHZGo5Yk5MY0pMRWgwODhCTFdKLU53SWthVFBIRER6cl9HOUNhUGlVczVwOE9hdTNralNzb2ZpUTlEcHZuRGRid2M?oc=5&hl=en-US&gl=US&ceid=US:en",
-            "origin": "Google News",
-            "matches": []
-          },
-          {
-            "title": "IHSG Melonjak 0,60% ke 5.151 pada Hari Terakhir Perdagangan 2026 - Liputan6.com",
-            "published": "Wed, 30 Dec 2026 09:38:58 GMT",
-            "source": "Liputan6.com",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY0U5NEQ1Q0ZsN3AxcFBoaWhDa2tfdzVPUEZaQ09HT20zQ2I2TWk0ek9KUFV5YThzOGFlNEFITDM1UHllRHdTZ0VZM1VEQnhFcjRKNWRodERsd0wzWGpSUmdNdG1Va25RQnZybWM3b1JfRmdEMm9IWkg0b09UcmRKYmlIMTZQUUhMYWN5MzBNU0dLY1FqMjk1WmJXYjVxUEhIMXFPSXpOTWMtZ9IBnwFBVV95cUxNNVNjRWJ1WkZldndHa2xXdmo1dGFFZ2tJX0ZaQUF4WW81Sm1qcWJEQmwxU1lKaThqWHBJMFJHWV9IZVNfVjFVX05Bckh1RUhyZWVLNE9pR0dhWmJ5Nk5lSlV5ZWlwenM1alhCaS1ITjhUVE41SWFtSThfZXJCMW93X2NhcTh3WVhvNTdLb21fdklfeUQ2WDFWaEE0VFkxYmM?oc=5&hl=en-US&gl=US&ceid=US:en",
-            "origin": "Google News",
-            "matches": [
-              {
-                "id": 2,
-                "nama": "Rights Issue",
-                "sentimen": "neutral",
-                "bobot": 1,
-                "warning": "Bisa dilutif — analisis lebih lanjut",
-                "level": "korporasi"
-              }
-            ]
-          },
-          {
-            "title": "Net Sell 2026 Rp 132 T, Ini Saham Paling Diobral dan Diborong Asing - investor.id",
-            "published": "Tue, 29 Dec 2026 13:38:08 GMT",
-            "source": "investor.id",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMEpzdjd0UTQ2T0RTWTdqbW1vTUtVR19OM0p5QmxWRkh0TGs5X0c5ZV80SjY1NE5JTmRrem9IdkRRYkFsQkNIcVN4VWNyaXExUERZeFIwRTdSdWtIMWttdURWc2stdGpVUmNWLUJ5RzFkLTE4d0VLbUdNN1QzVHVWbmVCS25iQXRXdHRDZVVuYUI1VzZtZkFZR2xzV19fNW5ydHc?oc=5&hl=en-US&gl=US&ceid=US:en",
             "origin": "Google News",
             "matches": []
           }
@@ -11927,18 +12362,10 @@
       "klasifikasi": "WATCH",
       "news": {
         "overall": "positive",
-        "skor_normalized": 6.2,
-        "skor_korporasi": 5,
+        "skor_normalized": 5.6,
+        "skor_korporasi": 4,
         "skor_makro": -3,
         "kategori_match": [
-          {
-            "id": 1,
-            "nama": "Dividen",
-            "sentimen": "bullish",
-            "bobot": 4,
-            "warning": "",
-            "level": "korporasi"
-          },
           {
             "id": 1,
             "nama": "Dividen",
@@ -11968,21 +12395,12 @@
             "matches": []
           },
           {
-            "title": "Rekomendasi Saham BRI (BBRI) usai Umumkan Dividen Rp21 T - Bloomberg Technoz",
-            "published": "Fri, 25 Dec 2026 03:45:00 GMT",
-            "source": "Bloomberg Technoz",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR0RqRlVXM2dMRnlka1FNQzRZR1RvRDREUTJVV3BubS1SQTJ3NDJiSGIxTG84MmtKX1V6RnJaTGZpNHhUWEgtT2lueWdVdkpVNUU2c0JVRG9hclBDbm1HOW9xNlZ2U2dEOTd3WEhJN294MXhWbE1ycXd2ZlJEVWVFZEF2Nk5GY29FbjZDU19MRGFIUnVkZTJXeHA1bTB0LTVRWDIzNmtrMms2dw?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "title": "BBRI dan TLKM Teratas, Cek 10 Saham Net Sell Terbesar Asing di Awal Pekan Ini - TradingView",
+            "published": "Mon, 28 Dec 2026 11:42:27 GMT",
+            "source": "TradingView",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yVmtPd0l4eEQtMjQ2YURwNXg2RG1qUERCNUtITVZLQ1UyaW92bFRoM29SSHdZd1c3LXl2NS1WX2Nfc1N2SUgzR09Qd2hLV3A1YTRBb0ZVMmZuNTdLZGR2QzlWb0xoZw?oc=5&hl=en-US&gl=US&ceid=US:en",
             "origin": "Google News",
-            "matches": [
-              {
-                "id": 1,
-                "nama": "Dividen",
-                "sentimen": "bullish",
-                "bobot": 4,
-                "warning": "",
-                "level": "korporasi"
-              }
-            ]
+            "matches": []
           },
           {
             "title": "BRI Jual 67% Saham BRI Danareksa Sekuritas ke BNI Rp 770,5 Miliar, Ini Tujuannya - kontan.co.id",
@@ -12522,6 +12940,14 @@
             "bobot": 4,
             "warning": "",
             "level": "korporasi"
+          },
+          {
+            "id": 1,
+            "nama": "Dividen",
+            "sentimen": "bullish",
+            "bobot": 4,
+            "warning": "",
+            "level": "korporasi"
           }
         ],
         "warnings": [],
@@ -12587,12 +13013,21 @@
             ]
           },
           {
-            "title": "Saham BBCA Diborong Asing Rp514,5 Miliar di Hari Terakhir Perdagangan 2026 - Ajaib",
-            "published": "Thu, 31 Dec 2026 07:21:52 GMT",
-            "source": "Ajaib",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQalR6bkEzNmlqeE5QdTZnRVNWN1J0c2F1UnZRTXY0N2dSb0g3OWlwWHVRWmJyYTJEQy13Ykt4MWRzWHFHWjlLRjVkNW1uQVNkVm5LTmJxSXJEaWZkVUpaZXdPWUg2LVUwMlRyMlNsTDd3alZheXB4azFNN003Mm9uVkZEMTNkNGZwcHIyT0hkeGdqOUVi?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "title": "BBRI dan BMRI Tebar Dividen Interim Rp 33,13 Triliun, Hari Ini Terakhir Beli Saham agar Kebagian - Kompas.com",
+            "published": "Wed, 30 Dec 2026 03:37:00 GMT",
+            "source": "Kompas.com",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ1MxTWJKaVg0RktrM3JSX3k4blV5X093NXhRMHFuYWU3YTFob1YzNVZ5NGUyNDF5T29oS2RXQW1ka2J2Rk9mYXhWZzZFY0Mxd3BVMXFGX1d6TVBxeDd6Nm5lOXBMT2ljal9hTDM5SVJsTmNvMWJVbUVYYnVoOXRVejlXeHIyLUFpVXdiQmJQUDRNRjJxYVMxeS1DbnZqZ3RSMjIyRzgxd1dzcGhGQzFBVXZ4ZF9RWWNjLTQ2eWtlRGI2eXM?oc=5&hl=en-US&gl=US&ceid=US:en",
             "origin": "Google News",
-            "matches": []
+            "matches": [
+              {
+                "id": 1,
+                "nama": "Dividen",
+                "sentimen": "bullish",
+                "bobot": 4,
+                "warning": "",
+                "level": "korporasi"
+              }
+            ]
           }
         ]
       }
@@ -13607,452 +14042,6 @@
       }
     },
     {
-      "kode": "ITMG",
-      "nama": "PT Indo Tambangraya Megah Tbk",
-      "sektor": "Energy",
-      "harga": 26975.0,
-      "change_pct": -0.09,
-      "ma20": 27885.0,
-      "ma50": 24829.0,
-      "rsi": 51.9,
-      "macd_line": 548.72,
-      "macd_signal": 940.69,
-      "macd_bullish": false,
-      "vol_ratio": 0.26,
-      "above_ma20": false,
-      "above_ma50": true,
-      "golden_cross": true,
-      "bullish_candle": false,
-      "body_ratio": 0.41,
-      "pbv": 15970.99,
-      "per": 9.32,
-      "roe": 10.13,
-      "der": 4.65,
-      "dps": 738.0,
-      "yield_kotor": 2.74,
-      "yield_bersih": 2.47,
-      "div_history": [
-        {
-          "tanggal": "2023-04-11",
-          "dps": 6416.0
-        },
-        {
-          "tanggal": "2023-09-12",
-          "dps": 2660.0
-        },
-        {
-          "tanggal": "2024-04-17",
-          "dps": 1747.0
-        },
-        {
-          "tanggal": "2024-09-10",
-          "dps": 1228.0
-        },
-        {
-          "tanggal": "2025-04-21",
-          "dps": 2245.0
-        },
-        {
-          "tanggal": "2025-11-13",
-          "dps": 738.0
-        }
-      ],
-      "div_years": 3,
-      "div_konsisten": true,
-      "ex_date": "2025-11-13",
-      "cum_date": "2025-11-12",
-      "days_to_cum": -152,
-      "price_history": [
-        {
-          "date": "2026-02-23",
-          "open": 22500.0,
-          "high": 22650.0,
-          "low": 22500.0,
-          "close": 22625.0,
-          "vol": 721300
-        },
-        {
-          "date": "2026-02-24",
-          "open": 22600.0,
-          "high": 22650.0,
-          "low": 22500.0,
-          "close": 22650.0,
-          "vol": 1149100
-        },
-        {
-          "date": "2026-02-25",
-          "open": 22650.0,
-          "high": 22650.0,
-          "low": 22500.0,
-          "close": 22575.0,
-          "vol": 1005600
-        },
-        {
-          "date": "2026-02-26",
-          "open": 22550.0,
-          "high": 22675.0,
-          "low": 22325.0,
-          "close": 22450.0,
-          "vol": 1855500
-        },
-        {
-          "date": "2026-02-27",
-          "open": 22450.0,
-          "high": 22775.0,
-          "low": 22250.0,
-          "close": 22775.0,
-          "vol": 1892300
-        },
-        {
-          "date": "2026-03-02",
-          "open": 22775.0,
-          "high": 23500.0,
-          "low": 22725.0,
-          "close": 23500.0,
-          "vol": 5014000
-        },
-        {
-          "date": "2026-03-03",
-          "open": 24025.0,
-          "high": 25000.0,
-          "low": 23725.0,
-          "close": 25000.0,
-          "vol": 8806300
-        },
-        {
-          "date": "2026-03-04",
-          "open": 25100.0,
-          "high": 25875.0,
-          "low": 24450.0,
-          "close": 25000.0,
-          "vol": 11958000
-        },
-        {
-          "date": "2026-03-05",
-          "open": 24900.0,
-          "high": 25975.0,
-          "low": 24650.0,
-          "close": 25975.0,
-          "vol": 6643300
-        },
-        {
-          "date": "2026-03-06",
-          "open": 26100.0,
-          "high": 27175.0,
-          "low": 25750.0,
-          "close": 26975.0,
-          "vol": 8683800
-        },
-        {
-          "date": "2026-03-09",
-          "open": 27000.0,
-          "high": 28300.0,
-          "low": 26575.0,
-          "close": 28300.0,
-          "vol": 13040800
-        },
-        {
-          "date": "2026-03-10",
-          "open": 27800.0,
-          "high": 28150.0,
-          "low": 27000.0,
-          "close": 28025.0,
-          "vol": 8255200
-        },
-        {
-          "date": "2026-03-11",
-          "open": 27200.0,
-          "high": 27750.0,
-          "low": 26000.0,
-          "close": 26250.0,
-          "vol": 6949700
-        },
-        {
-          "date": "2026-03-12",
-          "open": 26550.0,
-          "high": 27775.0,
-          "low": 26550.0,
-          "close": 27725.0,
-          "vol": 7123500
-        },
-        {
-          "date": "2026-03-13",
-          "open": 27700.0,
-          "high": 28000.0,
-          "low": 27325.0,
-          "close": 27725.0,
-          "vol": 4222200
-        },
-        {
-          "date": "2026-03-16",
-          "open": 27625.0,
-          "high": 27875.0,
-          "low": 27000.0,
-          "close": 27825.0,
-          "vol": 4073900
-        },
-        {
-          "date": "2026-03-17",
-          "open": 27750.0,
-          "high": 28100.0,
-          "low": 27525.0,
-          "close": 28000.0,
-          "vol": 6875400
-        },
-        {
-          "date": "2026-03-25",
-          "open": 28000.0,
-          "high": 30150.0,
-          "low": 27950.0,
-          "close": 30050.0,
-          "vol": 9429900
-        },
-        {
-          "date": "2026-03-26",
-          "open": 30050.0,
-          "high": 30700.0,
-          "low": 29250.0,
-          "close": 29500.0,
-          "vol": 5321200
-        },
-        {
-          "date": "2026-03-27",
-          "open": 29650.0,
-          "high": 29725.0,
-          "low": 28325.0,
-          "close": 28825.0,
-          "vol": 4104500
-        },
-        {
-          "date": "2026-03-30",
-          "open": 29500.0,
-          "high": 30300.0,
-          "low": 29400.0,
-          "close": 30075.0,
-          "vol": 6757500
-        },
-        {
-          "date": "2026-03-31",
-          "open": 30200.0,
-          "high": 30250.0,
-          "low": 29100.0,
-          "close": 29725.0,
-          "vol": 4610000
-        },
-        {
-          "date": "2026-04-01",
-          "open": 29150.0,
-          "high": 29400.0,
-          "low": 27650.0,
-          "close": 27775.0,
-          "vol": 7678700
-        },
-        {
-          "date": "2026-04-02",
-          "open": 27500.0,
-          "high": 28200.0,
-          "low": 27050.0,
-          "close": 27325.0,
-          "vol": 7979300
-        },
-        {
-          "date": "2026-04-06",
-          "open": 27900.0,
-          "high": 27900.0,
-          "low": 26600.0,
-          "close": 26650.0,
-          "vol": 3313300
-        },
-        {
-          "date": "2026-04-07",
-          "open": 27300.0,
-          "high": 27300.0,
-          "low": 26150.0,
-          "close": 26650.0,
-          "vol": 2692200
-        },
-        {
-          "date": "2026-04-08",
-          "open": 26100.0,
-          "high": 26450.0,
-          "low": 25025.0,
-          "close": 26175.0,
-          "vol": 5005100
-        },
-        {
-          "date": "2026-04-09",
-          "open": 26250.0,
-          "high": 27175.0,
-          "low": 26250.0,
-          "close": 27125.0,
-          "vol": 4225300
-        },
-        {
-          "date": "2026-04-10",
-          "open": 27125.0,
-          "high": 27150.0,
-          "low": 26775.0,
-          "close": 27000.0,
-          "vol": 1683900
-        },
-        {
-          "date": "2026-04-13",
-          "open": 27250.0,
-          "high": 27500.0,
-          "low": 26825.0,
-          "close": 26975.0,
-          "vol": 1478600
-        }
-      ],
-      "ma20_history": [
-        22206.0,
-        22214.0,
-        22210.0,
-        22222.0,
-        22265.0,
-        22330.0,
-        22482.0,
-        22638.0,
-        22835.0,
-        23081.0,
-        23390.0,
-        23694.0,
-        23905.0,
-        24186.0,
-        24460.0,
-        24750.0,
-        25040.0,
-        25425.0,
-        25770.0,
-        26088.0,
-        26460.0,
-        26814.0,
-        27074.0,
-        27318.0,
-        27511.0,
-        27669.0,
-        27728.0,
-        27834.0,
-        27885.0,
-        27885.0
-      ],
-      "ma50_history": [
-        22032.0,
-        22045.0,
-        22056.0,
-        22067.0,
-        22084.0,
-        22120.0,
-        22185.0,
-        22254.0,
-        22350.0,
-        22462.0,
-        22602.0,
-        22730.0,
-        22824.0,
-        22942.0,
-        23056.0,
-        23173.0,
-        23296.0,
-        23456.0,
-        23608.0,
-        23744.0,
-        23906.0,
-        24060.0,
-        24177.0,
-        24286.0,
-        24380.0,
-        24470.0,
-        24548.0,
-        24644.0,
-        24736.0,
-        24829.0
-      ],
-      "net_income": 190940000,
-      "shares_outstanding": 1123887100,
-      "last_updated": "2026-04-13 14:41:31",
-      "flags": [],
-      "skor_detail": {
-        "yield_bersih_4pct": 0,
-        "yield_tidak_abnormal": 1,
-        "div_konsisten_3thn": 1,
-        "div_konsisten_5thn": 0,
-        "dividen_aktif": 1,
-        "pbv_wajar": 0,
-        "per_wajar": 1,
-        "roe_positif": 1,
-        "der_aman": 1,
-        "above_ma20": 0,
-        "above_ma50": 1,
-        "golden_cross": 1,
-        "rsi_ideal": 1,
-        "rsi_tidak_overbought": 1,
-        "macd_bullish": 0,
-        "volume_normal": 0,
-        "volume_momentum": 0,
-        "candle_bullish": 0,
-        "candle_body_kuat": 1,
-        "upcoming_dividen": 1,
-        "news_positif": 0,
-        "news_tidak_major_neg": 1
-      },
-      "total_skor": 13,
-      "skor_maks": 22,
-      "pct": 59.1,
-      "klasifikasi": "WATCH",
-      "news": {
-        "overall": "negative",
-        "skor_normalized": 3.1,
-        "skor_korporasi": 0,
-        "skor_makro": -3,
-        "kategori_match": [],
-        "warnings": [],
-        "total_berita": 5,
-        "items": [
-          {
-            "title": "Tarif DSI 0,5% Berlaku Januari, Laba ITMG dan SMAR Berpotensi Paling Tergerus - Ajaib",
-            "published": "Thu, 31 Dec 2026 01:26:07 GMT",
-            "source": "Ajaib",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcUJPYVlWVDRRRkNFZ2EycUgwWTFiTGhmWEdTYk42ZkRvZEh2NmpJQ3NGbnB6VllQclh1Mzh6WEdkbjJCWXhuMEZmNTJ1REkxSDZhRmVNWThiUkNjdVdvSVRPWVJGV2NUdk1tNWtfNi1DdnJmZERqaUZaVThfMDB4dkpnRUkzVzkwUy0waFJqcjlfUDZOd2pwUDJiV0ZjTkRJ?oc=5&hl=en-US&gl=US&ceid=US:en",
-            "origin": "Google News",
-            "matches": []
-          },
-          {
-            "title": "ITMG, SMAR, PTBA, BUMI, AALI Jadi Saham Paling Terdampak Tarif DSI - Bisnis.com - Market",
-            "published": "Sat, 26 Dec 2026 21:56:21 GMT",
-            "source": "Bisnis.com - Market",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTW01dzRxTkFoZE9Yc3VkYU4tTlJWN095RXZrUTA3QVJoSzh5Wm00LVcyTS1JeGpZV0xLSzNKRkVnS0ROTklnLXJwT2pVMHBkV2tHVl9JRE94Qk1TMGU2MEVGa3p6ZXZIYjFTdk0ySmpjQk00dl92ZlRGM0V6VFpmaWlodHI4MjU3OEk3aHptSDZiQllIOEtTRVFCdDUteTlGV2I1ai1rUGNDR2E0MlNGQ1dVak4?oc=5&hl=en-US&gl=US&ceid=US:en",
-            "origin": "Google News",
-            "matches": []
-          },
-          {
-            "title": "Intip Rekomendasi Saham AADI, ADRO, ITMG dan PTBA untuk Perdagangan Senin (28/12) - kontan.co.id",
-            "published": "Sun, 27 Dec 2026 04:51:30 GMT",
-            "source": "kontan.co.id",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeGNMczRCaXMwMC13NWtwdTJRU3JVXzRiM3g5bHF2d3h5NVNGNXpMQk1ENmUzUUs4NWxITURLRWNJZ2k4bExfMFVPMDg1WkpYcTZwTDdnNlNEc0x3eFVya2N0Q2NFVUZZX3lZay1RV3FHcW03QVFhblYzandSTkFBR2N0UzRkUVJ3MjR0NHhaTHRLMHZsNDZhcE5kQ3prQW1rTk1MOHM4TGd5RHhYZEp0Z3FR0gGqAUFVX3lxTE5wUWNVLVFndUVDYVpWZW9QYklBa0FVZWRVX1VFQmRZZ1R6bDRlazJvd2VMc2phZGdsYmpJcDRrbThfdW1OeW5qMU5NVC1nUm9Ec1MtMFlJRENDUUZudTRuRzVBV2ZIQWZXd3VwOFNZRnE1N1RZN0IzaXUxcGlNUGVGRVRLV0NYeUpoU21CVXZnWjVvZ3NCNXA1a0pDOHNob2k1Y1k0WU9aLWF3?oc=5&hl=en-US&gl=US&ceid=US:en",
-            "origin": "Google News",
-            "matches": []
-          },
-          {
-            "title": "ITMG Alihkan PLTS 2,2 MWp Senilai Rp33,6 Miliar ke Anak Usaha Tambang - Emitennews.com",
-            "published": "Thu, 31 Dec 2026 06:00:00 GMT",
-            "source": "Emitennews.com",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUTlqNzVTMDZKel95NHUteEozTFRERWl4cFZ4SlB4aFRKa1doVWhUWU55azRmZ2QzOVdlVjVlczRvLTZPdlBiXzVHNEY3bU0zdGRfNm5GZ21HUEU5NWhzanFpYy1uM3VqNm44VWZ1c1lZUnNiS2Z3aFhGNzYxQU01U1NkSHZyUmhCZjk0VEdIQ2J2cjdaQXZzTElSajB5RVp5?oc=5&hl=en-US&gl=US&ceid=US:en",
-            "origin": "Google News",
-            "matches": []
-          },
-          {
-            "title": "Anak Usaha ITMG Lakukan Transaksi Afiliasi Penjualan Aset PLTS Senilai Rp33,6 Miliar - PintarSaham",
-            "published": "Wed, 30 Dec 2026 01:11:08 GMT",
-            "source": "PintarSaham",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNkJDWVA4MldhNy0wUGoxbV94OXRHSFExLXl3cEJ1NGUwVUE5TEtiTTdNYmtUX1lGdzJJcHhNNUtvc211SDZGblRoekFIZEJPcEJhM1Q2dG80WWxlYUk3ZkhOY0NZQUlxMWZBUXBFWkp3SmxLdTliWnVGTXVWSUlRejE5Sl9ITE5WV2RHQVo3N05Pc0xvUmtESmxyOUthT3dBZUZCVjEtV1NqbTQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-            "origin": "Google News",
-            "matches": []
-          }
-        ]
-      }
-    },
-    {
       "kode": "UNVR",
       "nama": "PT Unilever Indonesia Tbk",
       "sektor": "Consumer Defensive",
@@ -14930,12 +14919,23 @@
       "pct": 59.1,
       "klasifikasi": "WATCH",
       "news": {
-        "overall": "negative",
-        "skor_normalized": 3.1,
-        "skor_korporasi": 0,
+        "overall": "neutral",
+        "skor_normalized": 5.0,
+        "skor_korporasi": 3,
         "skor_makro": -3,
-        "kategori_match": [],
-        "warnings": [],
+        "kategori_match": [
+          {
+            "id": 6,
+            "nama": "Akuisisi",
+            "sentimen": "bullish",
+            "bobot": 3,
+            "warning": "Tergantung valuasi — cek detail",
+            "level": "korporasi"
+          }
+        ],
+        "warnings": [
+          "Tergantung valuasi — cek detail"
+        ],
         "total_berita": 5,
         "items": [
           {
@@ -14971,12 +14971,21 @@
             "matches": []
           },
           {
-            "title": "BRI Danareksa Prediksi IHSG di 5.140-5.205, Pilih 3 Saham - Medialokal.co",
-            "published": "Sun, 27 Dec 2026 23:01:31 GMT",
-            "source": "Medialokal.co",
-            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYy04RzBRaG9weXZZdHNoZDdFcU5iYlFGNnFESW9YTUotWnVzRTNvZFFvVVpsZW1tMHA4RFJkVnBkeFNQVThIcHJ5NUdtRGhzODlGQTB5S2ZycGwtNjM4bkQ4ZHVDVUlwRXFJSTN0bE9qNWo4TTM5MTM5QUVqTXNVVW9fTFhneEt2aWlQT0tMMVVEX0JHT0dnYXJR0gGPAUFVX3lxTE1PQUxTV0F4dU9qd3dtUFZVUFdEa281U3I1b016a044V3NMZDI4YjhFaVVaZXpqQnc1cHVsbmhpemcyY1ZiTjl1Q0NpSnBOVVdWalRKWVF3dXNRR09PYXFjM3NXNzlibjk4QUJPb3JHM2tsZFAwLWtwa0QzbUJJcGF6R21IYzRIXzh4dHhyWVRN?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "title": "IHSG Diprediksi Konsolidasi pada Pekan Terakhir 2026, Simak Rekomendasi Saham Berikut - kontan.co.id",
+            "published": "Sun, 27 Dec 2026 22:30:10 GMT",
+            "source": "kontan.co.id",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUlQ4QVpKaW9QZDFBdTBaQnRnUHk2ZnBQY2d3UUUtYVJ4OGstbVMzWWhUdUZWZzBKdk05UjhJR0c2M1Fhd1NLYVFlOHFaZUYwVE1qeU1ONk54YTZ2UHVWU0l5d3FqWFVaeThNQzhTV1JCdWFEcS1XWWtpWnJJUGRabnRLbkFXZFpUY1M2TWR1enhEVmR3MzRSdEtYcjY4UXVtdm8xS0RWVzZWVUpkQ0ZReWpnY2J6bTlLQVNobtIBtAFBVV95cUxOb1Jwb25pZEFNS1J3VHdYeFFRd3VpSXZnRlpsX05DUkM3bWVDMDExUURld1ZFeDRrN25fLV9reUpiQWNWVVg3UWRsdXJJU3RRbDc0YmpVdDBxZnlCZFZid0FPdG8xSlcxUS1QMGNaQm1aUnQwaWVWQmZoNS1LazJHQ2YtQ0N0ZHRua2JmTHVNY19ia0NpOGc0TkkwdlJOZmsycFlhWXROTnExZFppVGZyNnZaa2s?oc=5&hl=en-US&gl=US&ceid=US:en",
             "origin": "Google News",
-            "matches": []
+            "matches": [
+              {
+                "id": 6,
+                "nama": "Akuisisi",
+                "sentimen": "bullish",
+                "bobot": 3,
+                "warning": "Tergantung valuasi — cek detail",
+                "level": "korporasi"
+              }
+            ]
           }
         ]
       }
@@ -15409,18 +15418,18 @@
             "matches": []
           },
           {
-            "title": "IHSG Naik 0,2% ke 5.197 pada Awal Perdagangan Senin (28/12/2026), Simak Data Saham di BEI - Berita Moneter",
-            "published": "Mon, 28 Dec 2026 02:40:00 GMT",
-            "source": "Berita Moneter",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeF9nLXB2WHJsekJsa19sM2JfdDk3S3FsLUlDOEU3Y1RFa0l0eGxTTnVGS01GMEdKOHhuakFtcU9JMThPamdZZHpuVHcxWmt3M3NJemQzdkw0RGwwZDFzVHNveV9yZnRCMnlab014ekVtWTEyWFNGRlRPWUNDQ0xPcHFBblpzZExCZ1RwWkY5NWM0RVNOSHowTlVJUTZlN0tqTXVZMGZsYVVBd0UxWHdkOA?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "title": "Dana Asing Kabur Rp420 M, 10 Saham Ini Justru Banyak Diserok - CNBC Indonesia",
+            "published": "Wed, 30 Dec 2026 00:35:10 GMT",
+            "source": "CNBC Indonesia",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUDBlb0tmcDhEX1pHMVZWa0ZLd1pFTmZ2TVk0ZUZkMFlyZG16eHMza0tTMVZSdF9xZFQ1U1VIY0xnUUJ3YS1LNm1WQjdYNi0ya1dHM1c1YU1Gdkc2Y29ET1FHcnlXbGxkay10eHdtTnhCTzdXMTJWTkNtb3IxQzlJUVZjdVd6bV9YNHJRQjVweG96amxaNXlkc2JFT0RDWllEdDVzZVBGMXRIOThjR2dxU1JBNlBReDdZV0Z2UlFB0gHDAUFVX3lxTE1yeGRDUjQxSFNXOXQzazMyUHpkMEFRVTVLWlVmcHZRS2RoNHpldktYUWZ3aExPSHpKa0hBSUVud2RnLU51ZFZBT3RER21NYUZ3TjF3Qi1vT3BKcDlwVjd2RTJoajFaUXY4SWljMTBfaWRNeTlpQ2s1a0NOLTZaWVhnZkVJdzZad3FseGJfejBoZV95akhkQ1ZCSE9xV1NpMklsU09DbjVPMmJRc1NNbTl3RjFQMXUxLXN2d3VNMzlzMi1yRQ?oc=5",
             "origin": "Google News",
             "matches": []
           },
           {
-            "title": "BBCA Diburu pada Desember, Ada Saham Lain yang Diborong sepanjang 2026 - investor.id",
-            "published": "Thu, 24 Dec 2026 23:00:00 GMT",
-            "source": "investor.id",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT2dpOGdxYTdvUXptcU5WN2RsektMZHMtNHlkWTQ0aFBDTUtDMjBwNXRTZUs1TjZ3TVI0dDlWS05tODR4TXBEa1Z5TjNOQlBIdm45ekFMbGZpX0ZOMDRrSVVuaVBvLTdiRTZkRWp5V2tpeHBPdURxbE9pNUpnOGZtNHE4Z1lVVVJaMDhiQXlmMklMeU8xeG92eTFpdEk3YUNXY3BfTmFB?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "title": "TINS Optimalkan Multiplier Effect Ekonomi Timah - Bisnis.com - Market",
+            "published": "Sun, 27 Dec 2026 03:55:50 GMT",
+            "source": "Bisnis.com - Market",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUVA1czBEZ1MyN0dfOTJmU01RVUZScnZoYk5Cemhhb3R3ZGh5dDFzVFhRVEkzemFyWnVoMDhaYmFQRU1zVXJ0aFA1Z3lLbVdvNVZrQ1EyTDZuU2dwQlFnQnMtbmJvWDVqRGpMdTdDa2J4ZFZTODd0MEl4VXFhSDA2X3BjMFdoVVIwUDQzTl9ibXBTS1NPaERzdGQ5SGFsLTFt?oc=5&hl=en-US&gl=US&ceid=US:en",
             "origin": "Google News",
             "matches": []
           }
@@ -16294,21 +16303,13 @@
         "skor_makro": -3,
         "kategori_match": [],
         "warnings": [],
-        "total_berita": 5,
+        "total_berita": 4,
         "items": [
           {
             "title": "BERITA POPULER: Saham ADRO Diserbu Asing hingga Arah Harga Emas di Ujung 2026 - investor.id",
             "published": "Sun, 27 Dec 2026 22:00:00 GMT",
             "source": "investor.id",
             "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb29XSlVXdUdWNW15amo0alpubC1VbEFrZUFyakF4emRTNGVBZUtUaGlVQk1vNDNGYXZNQkN4ZUVDTlFpQWR6Z1pTTmJySTk4Y1UyNTFlREQ1al9jQjE5SjFXd0lfUVZLR1FEbHhMQ1R0ekc5Y1JxN1dQSklaVG1UdUNrN0QzUmVwblk1SkhCcTc2bjJuWGQ1RGl2ekQ4ejhtTGdrWVl1RU85bDdxcWRV?oc=5&hl=en-US&gl=US&ceid=US:en",
-            "origin": "Google News",
-            "matches": []
-          },
-          {
-            "title": "Indeks Bisnis-27 Dibuka Menguat, Saham ADRO, ICBP, dan TLKM Kompak Hijau - Bisnis.com - Market",
-            "published": "Mon, 28 Dec 2026 02:23:11 GMT",
-            "source": "Bisnis.com - Market",
-            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ3gxLTJzT1d5X0ZUcFZEWUVDNlYxN3A5cHNwcm1xemFYd0VSNExUdlgzYXkwZm1UTEpzRF9uVHJzMFJDTTlfUnFHYjhremtTZHlnSllhYWI2U216QktYR1R5SDM4dTRDVWctWlNjRWxzVXYxc0V4Y1RvUENVM1JFMHVzLW9zazhFeHlKa2FtMGZJbXBuZmVrM1MwRV9ESXgtRGh3QkZKckh6RFFYdDEzR1k2SFhWSXJpSUdr?oc=5&hl=en-US&gl=US&ceid=US:en",
             "origin": "Google News",
             "matches": []
           },
@@ -17014,10 +17015,18 @@
       "klasifikasi": "WATCH",
       "news": {
         "overall": "positive",
-        "skor_normalized": 5.6,
-        "skor_korporasi": 4,
+        "skor_normalized": 6.2,
+        "skor_korporasi": 5,
         "skor_makro": -3,
         "kategori_match": [
+          {
+            "id": 1,
+            "nama": "Dividen",
+            "sentimen": "bullish",
+            "bobot": 4,
+            "warning": "",
+            "level": "korporasi"
+          },
           {
             "id": 1,
             "nama": "Dividen",
@@ -17028,7 +17037,7 @@
           }
         ],
         "warnings": [],
-        "total_berita": 4,
+        "total_berita": 5,
         "items": [
           {
             "title": "Saham MEDC Milik Siapa? Profil, Dividen & Harga 1 Lot - Pluang",
@@ -17048,26 +17057,43 @@
             ]
           },
           {
+            "title": "Daftar Saham LQ45 dengan PER Terendah & Tertinggi (30 Desember 2026), BUMI Naik 3,45% - kontan.co.id",
+            "published": "Fri, 01 Jan 2027 01:47:18 GMT",
+            "source": "kontan.co.id",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVjdaWFR1ZXpWeWF0RjlrbFlFOG5TN085NGkwMmVUdkVSb0JOQm1BN1otVkpzM0J2dFpYajhOX0lSbWVmbUpwdjJBWkV0ZkNNVXlMTzhzUWVNSzFnU0lvdkxzejFqVFpNQ2NRSkx1NndMQmhqMUtDR2ZMbmhybWZmZkdYMUFYN3BweUVOVmhDakE4ZVF2U3ctbDJURnAzQVRPdjk1WnZBMlk0aE1TS2F6MGRwQTbSAawBQVVfeXFMTUFLN1IzQXFaMUx3OFZfRnh2c2s5V3VVbmJWdElrSlBOSW5uN2lpUHJIVUdtd3o1aVUzV2lXZGxFWXNtakI5SjhBZ3djenoxY1pYODRuUVVzTjdBdl90MVZBdy1qRUpDZm5TaVNpeU5iTmxxbVVsRTFoYndIb3FZYkZ2Z01UczZEMG1icDljckhVSmxtM3NrQmFnRXVJaVREemwzcWNLWG1PMXNDTA?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "origin": "Google News",
+            "matches": []
+          },
+          {
+            "title": "Saham Murah Tak Pelit Dividen, Terungkap Nama-Namanya - investor.id",
+            "published": "Mon, 28 Dec 2026 10:03:00 GMT",
+            "source": "investor.id",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZGV1VTVjcFM0TzZkMVBVeU1GaktDNjE3djdveFUyVkhPSlp1Q3lDWU1DbjdnU0Z3M2xTODV3Sl94RDFTSFNXZ3hUZHJSMTlSbUhINmM1Y2dfX2dqRm5NbFpGeHYySzBFblF3YThSZXZQOEN3QmhkU1ViV2p4M2dBS0kzMWhpenFyUkRWd3F3?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "origin": "Google News",
+            "matches": [
+              {
+                "id": 1,
+                "nama": "Dividen",
+                "sentimen": "bullish",
+                "bobot": 4,
+                "warning": "",
+                "level": "korporasi"
+              }
+            ]
+          },
+          {
+            "title": "Bareskrim Polri Sebut Publik Hanya Kuasai 1% Saham DSSA - Medialokal.co",
+            "published": "Thu, 31 Dec 2026 00:01:31 GMT",
+            "source": "Medialokal.co",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQang4SmF3cVpxc3VxSkwwTURCNUFNSWtyYm1WX2RPNkZFSk1sMjhmY29yS1lEZFU2RFl6T1drSHFQdTlLMHNhU0pDekM0VmtBZkkyRExVS1NYQktNNVRuSHNFTzhVdGpKQU9mVTJXV2ZWWVQ3VjZtWWRDZHhUS1VvdlhkM1pWMzdJUjZGbUZtZHhyYTlwZnB3cHBn0gGPAUFVX3lxTE16cEZ4ekFHdFJ4Zk5NWDJVQTdiNkJBLUpZb2JNRTVrU0dYa3l2OEgwbl9aUVRiQ21XeDVUcEZtaF8wX0FVcDNhZUE5ZUgwTGZWMlNCWkVNVUt0ZXcyLTRkMXlXQmc2Sy01VHZxVHVnLUNvOC1wVWhrQk9GeWNEMjRiTUhURlpsbFFVQlJzRzRn?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "origin": "Google News",
+            "matches": []
+          },
+          {
             "title": "Fundamental MEDC - JournalArta",
             "published": "Wed, 30 Dec 2026 14:05:17 GMT",
             "source": "JournalArta",
             "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoVm5ub1hKaUNZQzN5MWdEOWNaSE5qVGFRMlNWbWJEOWIxWjdjdmE2ZC1iUU9oaDNvcFhSZk1LNTQzX2NZcjNNMGgtREJLblVIbkhQbTZRbkZyQWVBZ1QzYy12UQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-            "origin": "Google News",
-            "matches": []
-          },
-          {
-            "title": "Saham LQ45 Bergerak Variatif 23 Desember 2026 - Demokratis.co.id",
-            "published": "Fri, 25 Dec 2026 21:26:00 GMT",
-            "source": "Demokratis.co.id",
-            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fMEtldFBRaDJOWERVRGI5WUxyT2h0ZUF3N1lyeEFBcWtWSThrdUIyRXVFeGdpZjdTbnE1M1hRajZ0ZjMxREgzVUdsMEpLS2QtbUszLTJRX1pvUDJQZGRWMmdWNUktSjRTc21oMUF0OTNBeDBxYXF5M0Fn?oc=5&hl=en-US&gl=US&ceid=US:en",
-            "origin": "Google News",
-            "matches": []
-          },
-          {
-            "title": "34 Saham Murah Tawarkan Valuasi Menarik pada Akhir 2026 - Demokratis.co.id",
-            "published": "Mon, 28 Dec 2026 06:29:41 GMT",
-            "source": "Demokratis.co.id",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xX1BXMkszRFozYVNPRGl2Umt2a2pQTTM5eTFFT2NGZ2Jhd3ktRXR4SGoxQndIS2liWFJONy1aX3ZrNGZUNTJKS2FsdE1xbkY0SDlLVHB6T0hhT1FySmVmSTZuYUZDQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
             "origin": "Google News",
             "matches": []
           }
@@ -17531,10 +17557,10 @@
             ]
           },
           {
-            "title": "Daftar Saham LQ45 PER Terendah & Tertinggi (30 Desember 2026), BUMI Naik 3,45% - kontan.co.id",
-            "published": "Wed, 30 Dec 2026 23:21:31 GMT",
+            "title": "Daftar Saham LQ45 dengan PER Terendah & Tertinggi (30 Desember 2026), BUMI Naik 3,45% - kontan.co.id",
+            "published": "Fri, 01 Jan 2027 01:47:18 GMT",
             "source": "kontan.co.id",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVU5PRFUwZmx2SHp4UjRrSEsyRzJNSkZ1QUIwTnJsN3NoSGVHcGtBUVl3a3cxTWtPX1dKNGxwSkwzeXRxSktsTWx4RFFYY0w3eDlPU1FtOFVoRFdNUllKX0F1cFNhQ2FWc3EzQTdpTkU5ako4b0VJd1VTRWt0SDZnMVFzUGNpOTA5TGttbDAyUHg3TUhBVTdncGxHM1dqVzZLeGR2QjVEMkpza2vSAaMBQVVfeXFMT1czZ2ZpYzRvMUFnSUlBS3NVb2lwdkJJTFo0dGx6NkI1ODg1cmNjWU54ZF9XWHg5cDVobkVVSEVtdUFuZ0RYRVdkUlk5UktSV0lQOU0tVWhQeXBNbERYTW5OcnI3cmQxeV9FOTZfLWN3d2RjTEQyS0FOelRybFU2NThSTHVZa3J4dm9tUXlCaUhpTFhrY2RyQ1NXbVdOTFBvRm9iVQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVjdaWFR1ZXpWeWF0RjlrbFlFOG5TN085NGkwMmVUdkVSb0JOQm1BN1otVkpzM0J2dFpYajhOX0lSbWVmbUpwdjJBWkV0ZkNNVXlMTzhzUWVNSzFnU0lvdkxzejFqVFpNQ2NRSkx1NndMQmhqMUtDR2ZMbmhybWZmZkdYMUFYN3BweUVOVmhDakE4ZVF2U3ctbDJURnAzQVRPdjk1WnZBMlk0aE1TS2F6MGRwQTbSAawBQVVfeXFMTUFLN1IzQXFaMUx3OFZfRnh2c2s5V3VVbmJWdElrSlBOSW5uN2lpUHJIVUdtd3o1aVUzV2lXZGxFWXNtakI5SjhBZ3djenoxY1pYODRuUVVzTjdBdl90MVZBdy1qRUpDZm5TaVNpeU5iTmxxbVVsRTFoYndIb3FZYkZ2Z01UczZEMG1icDljckhVSmxtM3NrQmFnRXVJaVREemwzcWNLWG1PMXNDTA?oc=5&hl=en-US&gl=US&ceid=US:en",
             "origin": "Google News",
             "matches": []
           },
@@ -17559,5 +17585,5 @@
     }
   ],
   "skip": [],
-  "div_manual_updated": "2026-12-31 17:05:16"
+  "div_manual_updated": "2027-01-01 05:56:14"
 }
